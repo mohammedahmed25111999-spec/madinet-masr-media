@@ -379,20 +379,24 @@
           "post_id": "108430475234604_1155717227215248"
         },
         "ig": {
-          "status": "pending",
-          "media_id": null
+          "status": "published",
+          "media_id": "18119962331603078",
+          "published_at_utc": "2026-12-10T10:03:39Z"
         }
       },
       "story": {
         "unit_key": "u_esse_garden3",
         "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-10/story-12.jpg",
         "fb": {
-          "status": "pending",
-          "id": null
+          "status": "published",
+          "id": "2475801539894268",
+          "photo_id": "1156230243830613",
+          "published_at_utc": "2026-12-10T10:03:39Z"
         },
         "ig": {
-          "status": "pending",
-          "media_id": null
+          "status": "published",
+          "media_id": "18116181773179362",
+          "published_at_utc": "2026-12-10T10:03:39Z"
         }
       }
     },
