@@ -730,8 +730,9 @@
           "post_id": "108430475234604_1155718697215101"
         },
         "ig": {
-          "status": "pending",
-          "media_id": null
+          "status": "published",
+          "media_id": "18067809446527047",
+          "published_at_utc": "2026-12-10T19:04:19Z"
         }
       },
       "reel": {
@@ -739,12 +740,15 @@
         "caption": "3 غرف في تاج سيتي… بمقدم 677,830 جنيه 👀\n\nشقة في ÉTAJE – تاج سيتي القاهرة الجديدة\n🛏 3 غرف نوم\n📐 مساحة مباني 133 م² – الدور التالت\n💳 مقدم 5% = 677,830 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"133\" على واتساب أو كلمنا.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصور من مجتمع تاج سيتي للتوضيح)\n\n#تاج_سيتي #TajCity #ايتاج #ETAJE #شقق_3_غرف #القاهرة_الجديدة #مدينة_مصر #reels #ريلز",
         "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-10/reel-21.mp4",
         "fb": {
-          "status": "pending",
-          "post_id": null
+          "status": "published",
+          "post_id": "108430475234604_1156772057109765",
+          "video_id": "1685436826463211",
+          "published_at_utc": "2026-12-10T19:04:19Z"
         },
         "ig": {
-          "status": "pending",
-          "media_id": null
+          "status": "published",
+          "media_id": "18006011523030688",
+          "published_at_utc": "2026-12-10T19:04:19Z"
         }
       }
     },
