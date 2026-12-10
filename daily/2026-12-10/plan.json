@@ -415,8 +415,9 @@
           "post_id": "108430475234604_1155486527238318"
         },
         "ig": {
-          "status": "pending",
-          "media_id": null
+          "status": "published",
+          "media_id": "17956063383311971",
+          "published_at_utc": "2026-12-10T11:04:45Z"
         },
         "note": "FB post scheduled on 9 Dec (Butterfly S Villa, 990,909 EGP down payment); IG uses a new design with the same caption."
       },
@@ -425,12 +426,15 @@
         "caption": "تراس في الدور السابع… بمقدم 251,704 جنيه ☀️\n\nTerrace Apartment في Club Views – سراي\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 62.8 م² + تراس 5.8 م²\n💳 مقدم 5% = 251,704 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"تراس\" على واتساب أو كلمنا.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصور من مجتمع سراي للتوضيح)\n\n#سراي #Sarai #ClubViews #شقة_بتراس #TerraceApartment #أول_شقة #مدينة_مصر #reels #ريلز",
         "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-10/reel-13.mp4",
         "fb": {
-          "status": "pending",
-          "post_id": null
+          "status": "published",
+          "post_id": "108430475234604_1156280667158904",
+          "video_id": "4515723295355247",
+          "published_at_utc": "2026-12-10T11:04:45Z"
         },
         "ig": {
-          "status": "pending",
-          "media_id": null
+          "status": "published",
+          "media_id": "17924499108524664",
+          "published_at_utc": "2026-12-10T11:04:45Z"
         }
       }
     },
