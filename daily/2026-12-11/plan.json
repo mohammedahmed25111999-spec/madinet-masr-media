@@ -272,7 +272,9 @@
      "post_id": "108430475234604_1156907237096247"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "17959315563037579",
+     "published_at_cairo": "2026-12-11T08:04"
     }
    }
   },
