@@ -29,12 +29,12 @@
     "fb": {
      "status": "published",
      "post_id": "108430475234604_1159103596876611",
-     "published_at": "2026-12-13T00:2x Cairo"
+     "published_at": "2026-12-13T00:1x Cairo"
     },
     "ig": {
      "status": "published",
      "media_id": "17955601347345383",
-     "published_at": "2026-12-13T00:2x Cairo"
+     "published_at": "2026-12-13T00:1x Cairo"
     }
    }
   },
@@ -797,5 +797,5 @@
   "Designs and reel frames reviewed visually; post-20/story-20 hook reworded so the area unit does not wrap alone. Source photos 800x600 upscaled (accepted)."
  ],
  "fb_daily_count_planned": "24 posts + 3 reels + 3 stories = 30 (FB cap).",
- "fb_scheduled_verified_at": "2026-12-13 00:2x Cairo: 23 scheduled posts listed and re-read, times 01:00-23:00 Cairo match."
+ "fb_scheduled_verified_at": "2026-12-13 00:1x Cairo: 23 scheduled posts listed and re-read, times 01:00-23:00 Cairo match."
 }
