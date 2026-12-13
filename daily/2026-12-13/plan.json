@@ -435,7 +435,9 @@
           "post_id": "108430475234604_1159101613543476"
         },
         "ig": {
-          "status": "pending"
+          "status": "published",
+          "media_id": "18233624443326839",
+          "published_at_utc": "2026-12-13T11:04:40Z"
         }
       },
       "reel": {
@@ -462,10 +464,15 @@
           "sarai/sarai-033.jpg"
         ],
         "fb": {
-          "status": "pending"
+          "status": "published",
+          "post_id": "108430475234604_1159650586821912",
+          "video_id": "2218425858750748",
+          "published_at_utc": "2026-12-13T11:04:40Z"
         },
         "ig": {
-          "status": "pending"
+          "status": "published",
+          "media_id": "18663048493016607",
+          "published_at_utc": "2026-12-13T11:04:40Z"
         }
       }
     },
