@@ -637,7 +637,9 @@
           "post_id": "108430475234604_1159102000210104"
         },
         "ig": {
-          "status": "pending"
+          "status": "published",
+          "media_id": "18643672174065523",
+          "published_at": "2026-12-13 18:0x Cairo"
         }
       },
       "reel": {
@@ -664,10 +666,15 @@
           "sarai/sarai-012.jpg"
         ],
         "fb": {
-          "status": "pending"
+          "status": "published",
+          "post_id": "108430475234604_1159934470126857",
+          "video_id": "1195277949851829",
+          "published_at": "2026-12-13 18:0x Cairo"
         },
         "ig": {
-          "status": "pending"
+          "status": "published",
+          "media_id": "17941491639409145",
+          "published_at": "2026-12-13 18:0x Cairo"
         }
       }
     },
