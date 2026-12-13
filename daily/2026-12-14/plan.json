@@ -33,10 +33,14 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-00.jpg",
     "source_photo": "taj-city/taj-005.jpg",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1160223590097945",
+     "published_at": "2026-12-14T00:2x Cairo"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18173622115473435",
+     "published_at": "2026-12-14T00:2x Cairo"
     }
    }
   },
@@ -48,7 +52,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-01.jpg",
     "source_photo": "sarai/sarai-018.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-13T23:00:00Z",
+     "post_id": "108430475234604_1160218993431738"
     },
     "ig": {
      "status": "pending"
@@ -77,7 +83,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-02.jpg",
     "source_photo": "sarai/sarai-002.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T00:00:00Z",
+     "post_id": "108430475234604_1160219050098399"
     },
     "ig": {
      "status": "pending"
@@ -106,7 +114,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-03.jpg",
     "source_photo": "sarai/sarai-028.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T01:00:00Z",
+     "post_id": "108430475234604_1160219103431727"
     },
     "ig": {
      "status": "pending"
@@ -135,7 +145,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-04.jpg",
     "source_photo": "sarai/sarai-047.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T02:00:00Z",
+     "post_id": "108430475234604_1160219166765054"
     },
     "ig": {
      "status": "pending"
@@ -150,7 +162,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-05.jpg",
     "source_photo": "sarai/sarai-022.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T03:00:00Z",
+     "post_id": "108430475234604_1160219233431714"
     },
     "ig": {
      "status": "pending"
@@ -175,11 +189,13 @@
      "years": 12
     },
     "hook": "أول خطوة ليك في إيسي ريزيدنس",
-    "caption": "مقدم 306 ألف… وتبقى في esse residence.\n\nشقة غرفة نوم 79.41 م² في esse residence – سراي، من مدينة مصر، في الدور الخامس. ودي أقل مقدم في esse residence كلها حسب آخر تحديث عندنا.\n\n79 م² لغرفة نوم واحدة: ريسبشن مريح، ومساحة تكفي اتنين من غير زحمة.\n\n🏢 Typical Apartment – esse residence، سراي\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 79.41 م²\n💳 مقدم 5% = 306,083 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"esse\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #esseResidence #شقة_غرفة_نوم #شقق_للبيع #مقدم_5 #القاهرة_الجديدة #مدينة_مصر",
+    "caption": "مقدم 306 ألف… وتبقى في esse residence.\n\nشقة غرفة نوم 79.41 م² في esse residence – سراي، من مدينة مصر، في الدور الخامس. ودي أقل مقدم في esse residence كلها حسب آخر تحديث عندنا.\n\n79 م² لغرفة نوم واحدة… مساحة تكفي اتنين من غير زحمة.\n\n🏢 Typical Apartment – esse residence، سراي\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 79.41 م²\n💳 مقدم 5% = 306,083 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"esse\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #esseResidence #شقة_غرفة_نوم #شقق_للبيع #مقدم_5 #القاهرة_الجديدة #مدينة_مصر",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-06.jpg",
     "source_photo": "sarai/sarai-008.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T04:00:00Z",
+     "post_id": "108430475234604_1160219326765038"
     },
     "ig": {
      "status": "pending"
@@ -208,7 +224,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-07.jpg",
     "source_photo": "sarai/sarai-017.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T05:00:00Z",
+     "post_id": "108430475234604_1160220203431617"
     },
     "ig": {
      "status": "pending"
@@ -223,7 +241,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-08.jpg",
     "source_photo": "sarai/sarai-041.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T06:00:00Z",
+     "post_id": "108430475234604_1160220250098279"
     },
     "ig": {
      "status": "pending"
@@ -252,7 +272,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-09.jpg",
     "source_photo": "sarai/sarai-012.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T07:00:00Z",
+     "post_id": "108430475234604_1160220316764939"
     },
     "ig": {
      "status": "pending"
@@ -281,7 +303,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-10.jpg",
     "source_photo": "taj-city/taj-013.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T08:00:00Z",
+     "post_id": "108430475234604_1160220390098265"
     },
     "ig": {
      "status": "pending"
@@ -296,7 +320,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-11.jpg",
     "source_photo": "sarai/sarai-048.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T09:00:00Z",
+     "post_id": "108430475234604_1160220453431592"
     },
     "ig": {
      "status": "pending"
@@ -325,7 +351,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-12.jpg",
     "source_photo": "sarai/sarai-049.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T10:00:00Z",
+     "post_id": "108430475234604_1160220513431586"
     },
     "ig": {
      "status": "pending"
@@ -365,7 +393,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-13.jpg",
     "source_photo": "sarai/sarai-029.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T11:00:00Z",
+     "post_id": "108430475234604_1160221473431490"
     },
     "ig": {
      "status": "pending"
@@ -424,7 +454,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-14.jpg",
     "source_photo": "sarai/sarai-043.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T12:00:00Z",
+     "post_id": "108430475234604_1160221516764819"
     },
     "ig": {
      "status": "pending"
@@ -439,7 +471,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-15.jpg",
     "source_photo": "sarai/sarai-033.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T13:00:00Z",
+     "post_id": "108430475234604_1160221556764815"
     },
     "ig": {
      "status": "pending"
@@ -468,7 +502,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-16.jpg",
     "source_photo": "sarai/sarai-052.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T14:00:00Z",
+     "post_id": "108430475234604_1160221603431477"
     },
     "ig": {
      "status": "pending"
@@ -493,11 +529,13 @@
      "years": 12
     },
     "hook": "4 غرف وجنينة 138 م²",
-    "caption": "من 15 S Villa متاحة في The Butterfly… دي اللي جنينتها الأكبر.\n\nS Villa A في The Butterfly من مدينة مصر: 212 م² مباني، و4 غرف نوم، وجنينة 138 م² حسب آخر تحديث عندنا.\n\nنفس الفيلا ونفس المساحة… بس براح أكبر حواليك.\n\n🏡 S Villa A – The Butterfly\n🛏 4 غرف نوم\n📐 مساحة مباني 212 م²\n🌳 جنينة 138 م²\n💳 مقدم 5% = 1,217,987 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"138\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع The Butterfly)\n\n#ذا_بترفلاي #TheButterfly #SVilla #فيلا_4_غرف #فيلا_بجنينة #تقسيط_12_سنة #مدينة_مصر #MadinetMasr",
+    "caption": "من 15 S Villa A متاحة في The Butterfly… دي اللي جنينتها الأكبر.\n\nS Villa A في The Butterfly من مدينة مصر: 212 م² مباني، و4 غرف نوم، وجنينة 138 م² حسب آخر تحديث عندنا.\n\nنفس الفيلا ونفس المساحة… بس براح أكبر حواليك.\n\n🏡 S Villa A – The Butterfly\n🛏 4 غرف نوم\n📐 مساحة مباني 212 م²\n🌳 جنينة 138 م²\n💳 مقدم 5% = 1,217,987 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"138\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع The Butterfly)\n\n#ذا_بترفلاي #TheButterfly #SVilla #فيلا_4_غرف #فيلا_بجنينة #تقسيط_12_سنة #مدينة_مصر #MadinetMasr",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-17.jpg",
     "source_photo": "sarai/sarai-026.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T15:00:00Z",
+     "post_id": "108430475234604_1160221736764797"
     },
     "ig": {
      "status": "pending"
@@ -537,7 +575,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-18.jpg",
     "source_photo": "sarai/sarai-010.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T16:00:00Z",
+     "post_id": "108430475234604_1160221793431458"
     },
     "ig": {
      "status": "pending"
@@ -596,7 +636,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-19.jpg",
     "source_photo": "sarai/sarai-025.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T17:00:00Z",
+     "post_id": "108430475234604_1160222726764698"
     },
     "ig": {
      "status": "pending"
@@ -625,7 +667,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-20.jpg",
     "source_photo": "sarai/sarai-054.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T18:00:00Z",
+     "post_id": "108430475234604_1160222783431359"
     },
     "ig": {
      "status": "pending"
@@ -661,11 +705,13 @@
      "years": 10
     },
     "hook": "460 م² لعيلة كبيرة",
-    "caption": "5 غرف نوم على 460 م² مباني.\n\nStand Alone Villa في Kinda – تاج سيتي، من مدينة مصر. دي أكبر مساحة مباني في كل الفيلات اللي بنعرضها في تاج سيتي حسب آخر تحديث عندنا.\n\nلعيلة كبيرة، أو لحد عايز مكتب وأوضة ضيوف وجيم في نفس البيت.\n\n🏡 Stand Alone Villa – Kinda، تاج سيتي\n🛏 5 غرف نوم\n📐 مساحة مباني 460 م²\n💳 مقدم 5% = 3,893,067 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"Kinda 460\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #Kinda #فيلا_مستقلة #فيلا_5_غرف #StandAloneVilla #القاهرة_الجديدة #مدينة_مصر",
+    "caption": "5 غرف نوم على 460 م² مباني.\n\nStand Alone Villa في Kinda – تاج سيتي، من مدينة مصر. دي أكبر مساحة مباني في كل الفيلات اللي بنعرضها في تاج سيتي حسب آخر تحديث عندنا.\n\nلعيلة كبيرة، أو لحد محتاج مساحة للشغل والضيوف جوّه نفس البيت.\n\n🏡 Stand Alone Villa – Kinda، تاج سيتي\n🛏 5 غرف نوم\n📐 مساحة مباني 460 م²\n💳 مقدم 5% = 3,893,067 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"Kinda 460\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #Kinda #فيلا_مستقلة #فيلا_5_غرف #StandAloneVilla #القاهرة_الجديدة #مدينة_مصر",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-21.jpg",
     "source_photo": "taj-city/taj-003.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T19:00:00Z",
+     "post_id": "108430475234604_1160222873431350"
     },
     "ig": {
      "status": "pending"
@@ -710,7 +756,9 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-22.jpg",
     "source_photo": "sarai/sarai-035.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T20:00:00Z",
+     "post_id": "108430475234604_1160222930098011"
     },
     "ig": {
      "status": "pending"
@@ -735,16 +783,19 @@
      "years": 10
     },
     "hook": "فيلا بجنينة 109 م² في أوريجامي جولف",
-    "caption": "فيلا بجنينة في Origami Golf… بمقدم أقل من 1.15 مليون.\n\nQuatro Villa في Origami Golf – تاج سيتي، من مدينة مصر: 143.09 م² مباني، و3 غرف نوم، وجنينة 108.99 م². ودي الكواترو الوحيدة المتاحة في Origami Golf حسب آخر تحديث عندنا.\n\nالكواترو = 4 فيلات في مبنى واحد، كل فيلا بمدخلها وجنينتها.\n\n🏡 Quatro Villa – Origami Golf، تاج سيتي\n🛏 3 غرف نوم\n📐 مساحة مباني 143.09 م²\n🌳 جنينة 108.99 م²\n💳 مقدم 5% = 1,142,005 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"Quatro Golf\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #OrigamiGolf #كواترو #QuatroVilla #فيلا_بجنينة #القاهرة_الجديدة #مدينة_مصر",
+    "caption": "فيلا بجنينة في Origami Golf… بمقدم أقل من 1.15 مليون.\n\nQuatro Villa في Origami Golf – تاج سيتي، من مدينة مصر: 143.09 م² مباني، و3 غرف نوم، وجنينة 108.99 م². ودي الكواترو الوحيدة المتاحة في Origami Golf حسب آخر تحديث عندنا.\n\n🏡 Quatro Villa – Origami Golf، تاج سيتي\n🛏 3 غرف نوم\n📐 مساحة مباني 143.09 م²\n🌳 جنينة 108.99 م²\n💳 مقدم 5% = 1,142,005 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"Quatro Golf\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #OrigamiGolf #كواترو #QuatroVilla #فيلا_بجنينة #القاهرة_الجديدة #مدينة_مصر",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-23.jpg",
     "source_photo": "taj-city/taj-026.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-14T21:00:00Z",
+     "post_id": "108430475234604_1160223030098001"
     },
     "ig": {
      "status": "pending"
     }
    }
   }
- }
+ },
+ "fb_scheduled_verified_at": "2026-12-14 00:2x Cairo: 23 scheduled posts listed and re-read, times 01:00-23:00 Cairo match, captions match plan."
 }
