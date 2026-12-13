@@ -503,7 +503,9 @@
           "post_id": "108430475234604_1159101700210134"
         },
         "ig": {
-          "status": "pending"
+          "status": "published",
+          "media_id": "17978709597149538",
+          "published_at_utc": "2026-12-13T12:03:22Z"
         }
       }
     },
