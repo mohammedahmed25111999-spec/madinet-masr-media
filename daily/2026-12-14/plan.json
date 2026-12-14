@@ -501,7 +501,8 @@
           "post_id": "108430475234604_1160221556764815"
         },
         "ig": {
-          "status": "pending"
+          "status": "skipped",
+          "reason": "Mohammed decision 14 Dec: educational posts FB only (IG 24h publishing cap)"
         }
       }
     },
@@ -786,7 +787,8 @@
           "post_id": "108430475234604_1160222930098011"
         },
         "ig": {
-          "status": "pending"
+          "status": "skipped",
+          "reason": "Mohammed decision 14 Dec: educational posts FB only (IG 24h publishing cap)"
         }
       }
     },
