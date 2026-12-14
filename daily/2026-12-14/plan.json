@@ -208,7 +208,10 @@
      "post_id": "108430475234604_1160219326765038"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": null,
+     "published_at": "2026-12-14T04:04:40Z",
+     "note": "call timed out; success confirmed via Windsor action history"
     }
    }
   },
