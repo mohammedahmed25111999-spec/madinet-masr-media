@@ -1,822 +1,824 @@
 {
- "date": "2026-12-14",
- "timezone": "Africa/Cairo",
- "data_file": "availability-2026-11-28.xlsx",
- "fb_account": "108430475234604",
- "ig_account": "17841462862093491",
- "quality_notes": [
-  "lint_caption.py passed on all captions except reel-21 (known lint rounding: lint 1,512,944 vs down_payment.py ROUND_HALF_UP 1,512,945; script value used).",
-  "Claims (only/largest/lowest/counts) checked against availability-2026-11-28.xlsx; hour 19 claim narrowed to 4BR garden apts (Talala 3BR garden apts reach 215.4 m2).",
-  "Designs, stories and reel frames reviewed visually; hooks reworded where m2 wrapped alone. Source photos 800x600 upscaled (accepted)."
- ],
- "fb_daily_count_planned": "24 posts + 3 reels + 3 stories = 30 (FB cap).",
- "hours": {
-  "00": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p00",
-    "unit": {
-     "project": "Taj City",
-     "sub": "ORIGAMI",
-     "type": "Stand Alone",
-     "bua": 240,
-     "terrace": 0,
-     "garden": 220.6,
-     "roof": 73.03,
-     "floor": "V",
-     "beds": 4,
-     "dp": 2490479,
-     "years": 10
+  "date": "2026-12-14",
+  "timezone": "Africa/Cairo",
+  "data_file": "availability-2026-11-28.xlsx",
+  "fb_account": "108430475234604",
+  "ig_account": "17841462862093491",
+  "quality_notes": [
+    "lint_caption.py passed on all captions except reel-21 (known lint rounding: lint 1,512,944 vs down_payment.py ROUND_HALF_UP 1,512,945; script value used).",
+    "Claims (only/largest/lowest/counts) checked against availability-2026-11-28.xlsx; hour 19 claim narrowed to 4BR garden apts (Talala 3BR garden apts reach 215.4 m2).",
+    "Designs, stories and reel frames reviewed visually; hooks reworded where m2 wrapped alone. Source photos 800x600 upscaled (accepted)."
+  ],
+  "fb_daily_count_planned": "24 posts + 3 reels + 3 stories = 30 (FB cap).",
+  "hours": {
+    "00": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p00",
+        "unit": {
+          "project": "Taj City",
+          "sub": "ORIGAMI",
+          "type": "Stand Alone",
+          "bua": 240,
+          "terrace": 0,
+          "garden": 220.6,
+          "roof": 73.03,
+          "floor": "V",
+          "beds": 4,
+          "dp": 2490479,
+          "years": 10
+        },
+        "hook": "جنينة 220.6 م² تحت وروف 73 م² فوق",
+        "caption": "جنينة 220.6 م² تحت… وروف 73.03 م² فوق.\n\nStand Alone Villa في ORIGAMI – تاج سيتي، من مدينة مصر: 4 غرف نوم على 240 م² مباني. ودي الفيلا المستقلة الوحيدة المتاحة في ORIGAMI حسب آخر تحديث عندنا.\n\nمساحتين برّه البيت ليك لوحدك: الجنينة للعيلة والأطفال، والروف لقعدة المسا.\n\n🏡 Stand Alone Villa – ORIGAMI، تاج سيتي\n🛏 4 غرف نوم\n📐 مساحة مباني 240 م²\n🌳 جنينة 220.6 م² + روف 73.03 م²\n💳 مقدم 5% = 2,490,479 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"ORIGAMI\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #ORIGAMI #فيلا_مستقلة #StandAloneVilla #فيلا_بروف #القاهرة_الجديدة #مدينة_مصر #MadinetMasr",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-00.jpg",
+        "source_photo": "taj-city/taj-005.jpg",
+        "fb": {
+          "status": "published",
+          "post_id": "108430475234604_1160223590097945",
+          "published_at": "2026-12-14T00:2x Cairo"
+        },
+        "ig": {
+          "status": "published",
+          "media_id": "18173622115473435",
+          "published_at": "2026-12-14T00:2x Cairo"
+        }
+      }
     },
-    "hook": "جنينة 220.6 م² تحت وروف 73 م² فوق",
-    "caption": "جنينة 220.6 م² تحت… وروف 73.03 م² فوق.\n\nStand Alone Villa في ORIGAMI – تاج سيتي، من مدينة مصر: 4 غرف نوم على 240 م² مباني. ودي الفيلا المستقلة الوحيدة المتاحة في ORIGAMI حسب آخر تحديث عندنا.\n\nمساحتين برّه البيت ليك لوحدك: الجنينة للعيلة والأطفال، والروف لقعدة المسا.\n\n🏡 Stand Alone Villa – ORIGAMI، تاج سيتي\n🛏 4 غرف نوم\n📐 مساحة مباني 240 م²\n🌳 جنينة 220.6 م² + روف 73.03 م²\n💳 مقدم 5% = 2,490,479 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"ORIGAMI\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #ORIGAMI #فيلا_مستقلة #StandAloneVilla #فيلا_بروف #القاهرة_الجديدة #مدينة_مصر #MadinetMasr",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-00.jpg",
-    "source_photo": "taj-city/taj-005.jpg",
-    "fb": {
-     "status": "published",
-     "post_id": "108430475234604_1160223590097945",
-     "published_at": "2026-12-14T00:2x Cairo"
+    "01": {
+      "post": {
+        "kind": "educational",
+        "hook": "أصغر بيت بجنينة… بكام مقدم؟",
+        "caption": "ستوديو بباب على جنينة خاصة… المقدم بيبدأ من كام في كل مشروع؟\n\nGarden Studio = وحدة صغيرة في الدور الأرضي، ومعاها جنينة خاصة. أقل مقدم في كل مشروع حسب آخر تحديث عندنا:\n\n🌿 سراي – Sarai Royal Residence\n📐 38.4 م² + جنينة 28 م² | 💳 مقدم 5% = 183,976 جنيه | تقسيط حتى 12 سنة\n\n🌿 The Butterfly\n📐 40 م² + جنينة 26 م² | 💳 مقدم 5% = 205,030 جنيه | تقسيط حتى 12 سنة\n\n🌿 تاج سيتي – ÉTAJE\n📐 37 م² + جنينة 29 م² | 💳 مقدم 5% = 286,103 جنيه | تقسيط حتى 10 سنين\n\nفي التلاتة، الجنينة تقريباً قد مساحة الستوديو نفسه.\n\nابعت \"ستوديو\" واسم المشروع على واتساب، ونبعتلك المتاح بالمخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات أو مشروعي The Butterfly وتاج سيتي)\n\n#جاردن_ستوديو #GardenStudio #ستوديو_بجنينة #سراي #TheButterfly #تاج_سيتي #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-01.jpg",
+        "source_photo": "sarai/sarai-018.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-13T23:00:00Z",
+          "post_id": "108430475234604_1160218993431738"
+        },
+        "ig": {
+          "status": "published",
+          "media_id": "17921706402521485",
+          "published_at_utc": "2026-12-13T23:03:27Z"
+        }
+      }
     },
-    "ig": {
-     "status": "published",
-     "media_id": "18173622115473435",
-     "published_at": "2026-12-14T00:2x Cairo"
+    "02": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p02",
+        "unit": {
+          "project": "Sarai",
+          "sub": "ELM TREE PARK",
+          "type": "Typical APT",
+          "bua": 124.9,
+          "terrace": 0,
+          "garden": 0,
+          "roof": 0,
+          "floor": "5",
+          "beds": 3,
+          "dp": 462904,
+          "years": 12
+        },
+        "hook": "3 غرف نوم في سراي بمقدم أقل من 463 ألف",
+        "caption": "3 غرف نوم… والمقدم أقل من 463 ألف جنيه.\n\nشقة 124.9 م² في ELM TREE PARK – سراي، من مدينة مصر، في الدور الخامس. ودي أقل مقدم لشقة 3 غرف في ELM TREE PARK حسب آخر تحديث عندنا.\n\nأوضة لكل طفل، ومساحة مش هتضيق عليك بعد كام سنة.\n\n🏢 Typical Apartment – ELM TREE PARK، سراي\n🛏 3 غرف نوم\n📐 مساحة مباني 124.9 م²\n💳 مقدم 5% = 462,904 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"ELM 3\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #ElmTreePark #شقة_3_غرف #شقق_للبيع #مقدم_5 #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-02.jpg",
+        "source_photo": "sarai/sarai-002.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T00:00:00Z",
+          "post_id": "108430475234604_1160219050098399"
+        },
+        "ig": {
+          "status": "published",
+          "media_id": "17903592801395276",
+          "published_at_utc": "2026-12-14T00:03:35Z"
+        }
+      }
+    },
+    "03": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p03",
+        "unit": {
+          "project": "Butterfly",
+          "sub": "The Butterfly",
+          "type": "Garden DP",
+          "bua": 165,
+          "terrace": 0,
+          "garden": 66,
+          "roof": 0,
+          "floor": "Ground",
+          "beds": 3,
+          "dp": 679583,
+          "years": 12
+        },
+        "hook": "دوبلكس بجنينة بأقل مقدم في بترفلاي",
+        "caption": "الدور الأرضي ليك… واللي فوقه كمان.\n\nGarden Duplex في The Butterfly من مدينة مصر: 165 م² مباني على دورين، و3 غرف نوم، وجنينة خاصة 66 م². ودي أقل مقدم لدوبلكس بجنينة في The Butterfly حسب آخر تحديث عندنا.\n\nإحساس الفيلا بمدخل وجنينة، بمقدم أقل من 680 ألف.\n\n🏡 Garden Duplex – The Butterfly\n🛏 3 غرف نوم\n📐 مساحة مباني 165 م²\n🌳 جنينة 66 م²\n💳 مقدم 5% = 679,583 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"دوبلكس 165\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع The Butterfly)\n\n#ذا_بترفلاي #TheButterfly #جاردن_دوبلكس #GardenDuplex #دوبلكس_بجنينة #تقسيط_12_سنة #مدينة_مصر #MadinetMasr",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-03.jpg",
+        "source_photo": "sarai/sarai-028.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T01:00:00Z",
+          "post_id": "108430475234604_1160219103431727"
+        },
+        "ig": {
+          "status": "published",
+          "media_id": "18604359457068875",
+          "published_at_utc": "2026-12-14T01:03:30Z"
+        }
+      }
+    },
+    "04": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p04",
+        "unit": {
+          "project": "Talala",
+          "sub": "TALALA",
+          "type": "Garden APT",
+          "bua": 72.2,
+          "terrace": 0,
+          "garden": 117,
+          "roof": 0,
+          "floor": "Ground",
+          "beds": 1,
+          "dp": 493785,
+          "years": 15
+        },
+        "hook": "جنينة 117 م² لغرفة نوم واحدة",
+        "caption": "الجنينة هنا أكبر من الشقة بـ 44.8 م².\n\nGarden Apartment في تلالا من مدينة مصر: غرفة نوم واحدة على 72.2 م² مباني، ومعاها جنينة خاصة 117 م². ودي أكبر جنينة لشقة غرفة نوم في تلالا حسب آخر تحديث عندنا.\n\nبيت صغير جوّه… ومساحة خضرا كبيرة برّه.\n\n🌿 Garden Apartment – تلالا\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 72.2 م²\n🌳 جنينة 117 م²\n💳 مقدم 5% = 493,785 جنيه\n🗓 تقسيط حتى 15 سنة\n\nابعت \"117\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع تلالا)\n\n#تلالا #Talala #شقة_بجنينة #GardenApartment #شقة_غرفة_نوم #تقسيط_15_سنة #مدينة_مصر #MadinetMasr",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-04.jpg",
+        "source_photo": "sarai/sarai-047.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T02:00:00Z",
+          "post_id": "108430475234604_1160219166765054"
+        },
+        "ig": {
+          "status": "published",
+          "media_id": "18111593435198723",
+          "published_at_utc": "2026-12-14T02:03:19Z"
+        }
+      }
+    },
+    "05": {
+      "post": {
+        "kind": "educational",
+        "hook": "شقة بتراس: يعني إيه؟",
+        "caption": "Terrace Apartment… يعني إيه، وتفرق في إيه عن الشقة العادية؟\n\nشقة في دور متكرر، بس معاها تراس مفتوح خاص بيها: مساحة برّه للقعدة والزرع، من غير جنينة أرضي ولا روف.\n\nعندنا الشقق دي متاحة في Club Views – سراي، وأقل مقدم لكل عدد غرف حسب آخر تحديث عندنا:\n\n🛏 غرفة نوم | 62.8 م² + تراس 5.8 م² | 💳 مقدم 5% = 251,704 جنيه\n🛏 غرفتين | 137.7 م² + تراس 9.7 م² | 💳 مقدم 5% = 527,946 جنيه\n🛏 3 غرف | 158.2 م² + تراس 5.2 م² | 💳 مقدم 5% = 651,124 جنيه\n🛏 4 غرف | 208 م² + تراس 29 م² | 💳 مقدم 5% = 790,832 جنيه\n🗓 التقسيط حتى 12 سنة\n\nابعت \"تراس\" وعدد الغرف على واتساب، ونبعتلك المتاح بالمخطط.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات)\n\n#شقة_بتراس #TerraceApartment #ClubViews #سراي #Sarai #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-05.jpg",
+        "source_photo": "sarai/sarai-022.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T03:00:00Z",
+          "post_id": "108430475234604_1160219233431714"
+        },
+        "ig": {
+          "status": "published",
+          "media_id": "18134579860848130",
+          "published_at": "2026-12-14T03:03:15Z"
+        }
+      }
+    },
+    "06": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p06",
+        "unit": {
+          "project": "Sarai",
+          "sub": "esse residence",
+          "type": "Typical APT",
+          "bua": 79.41,
+          "terrace": 0,
+          "garden": 0,
+          "roof": 0,
+          "floor": "5",
+          "beds": 1,
+          "dp": 306083,
+          "years": 12
+        },
+        "hook": "أول خطوة ليك في إيسي ريزيدنس",
+        "caption": "مقدم 306 ألف… وتبقى في esse residence.\n\nشقة غرفة نوم 79.41 م² في esse residence – سراي، من مدينة مصر، في الدور الخامس. ودي أقل مقدم في esse residence كلها حسب آخر تحديث عندنا.\n\n79 م² لغرفة نوم واحدة… مساحة تكفي اتنين من غير زحمة.\n\n🏢 Typical Apartment – esse residence، سراي\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 79.41 م²\n💳 مقدم 5% = 306,083 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"esse\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #esseResidence #شقة_غرفة_نوم #شقق_للبيع #مقدم_5 #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-06.jpg",
+        "source_photo": "sarai/sarai-008.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T04:00:00Z",
+          "post_id": "108430475234604_1160219326765038"
+        },
+        "ig": {
+          "status": "published",
+          "media_id": null,
+          "published_at": "2026-12-14T04:04:40Z",
+          "note": "call timed out; success confirmed via Windsor action history"
+        }
+      }
+    },
+    "07": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p07",
+        "unit": {
+          "project": "Sarai",
+          "sub": "Sarai Royal Residence",
+          "type": "Typical APT",
+          "bua": 126.25,
+          "terrace": 0,
+          "garden": 0,
+          "roof": 0,
+          "floor": "5",
+          "beds": 3,
+          "dp": 460448,
+          "years": 12
+        },
+        "hook": "أقل مقدم 3 غرف في رويال ريزيدنس",
+        "caption": "لو بتدور على 3 غرف في سراي… ابدأ من هنا.\n\nشقة 126.25 م² في Sarai Royal Residence من مدينة مصر، في الدور الخامس، و3 غرف نوم. ودي أقل مقدم من 85 شقة 3 غرف متاحة في Sarai Royal Residence حسب آخر تحديث عندنا.\n\n🏢 Typical Apartment – Sarai Royal Residence\n🛏 3 غرف نوم\n📐 مساحة مباني 126.25 م²\n💳 مقدم 5% = 460,448 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"رويال 3\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #SaraiRoyalResidence #شقة_3_غرف #شقق_للبيع #تقسيط_12_سنة #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-07.jpg",
+        "source_photo": "sarai/sarai-017.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T05:00:00Z",
+          "post_id": "108430475234604_1160220203431617"
+        },
+        "ig": {
+          "status": "failed",
+          "attempts": 3,
+          "last_attempt_utc": "2026-12-14T05:08Z",
+          "error": "Instagram unknown error via Windsor (image URL verified 200, 1080x1350 JPEG)"
+        }
+      }
+    },
+    "08": {
+      "post": {
+        "kind": "educational",
+        "hook": "غرفتين بجنينة: المقدم بيبدأ من كام؟",
+        "caption": "شقة غرفتين بجنينة خاصة… المقدم بيبدأ من كام؟\n\nأقل مقدم لـ Garden Apartment بغرفتين نوم في كل مشروع حسب آخر تحديث عندنا:\n\n🌿 Sarai Royal Residence – سراي | 102.6 م² + جنينة 94 م² | 💳 456,604 جنيه | 12 سنة\n🌿 The Butterfly | 104 م² + جنينة 190 م² | 💳 463,924 جنيه | 12 سنة\n🌿 ELM TREE PARK – سراي | 102 م² + جنينة 72 م² | 💳 468,599 جنيه | 12 سنة\n🌿 esse residence – سراي | 103.32 م² + جنينة 78.1 م² | 💳 474,298 جنيه | 12 سنة\n🌿 تلالا | 100.4 م² + جنينة 84 م² | 💳 561,516 جنيه | 15 سنة\n🌿 ELAN – سراي | 130.41 م² + جنينة 220.3 م² | 💳 647,000 جنيه | 12 سنة\n🌿 ÉTAJE – تاج سيتي | 109 م² + جنينة 104 م² | 💳 679,228 جنيه | 10 سنين\n\n(المقدم = 5%، والمدة = أقصى مدة تقسيط)\n\nأول 4 الفرق بينهم أقل من 18 ألف جنيه، بس الجنينة بتفرق من 72 لـ 190 م².\n\nابعت \"غرفتين جنينة\" على واتساب، ونبعتلك المتاح بالمخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات أو مشروعات The Butterfly وتلالا وتاج سيتي)\n\n#شقة_بجنينة #GardenApartment #شقة_غرفتين #سراي #TheButterfly #تلالا #تاج_سيتي #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-08.jpg",
+        "source_photo": "sarai/sarai-041.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T06:00:00Z",
+          "post_id": "108430475234604_1160220250098279"
+        },
+        "ig": {
+          "status": "failed",
+          "attempts": 1,
+          "last_attempt_utc": "2026-12-14T06:04Z",
+          "error": "Instagram unknown error via Windsor (image URL verified 200, 1080x1350 JPEG); 2nd hour in a row, likely IG 24h publishing limit (~25 feed posts+reels)"
+        }
+      }
+    },
+    "09": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p09",
+        "unit": {
+          "project": "Sarai",
+          "sub": "Club Views",
+          "type": "Terrace APT",
+          "bua": 93.3,
+          "terrace": 25.3,
+          "garden": 0,
+          "roof": 0,
+          "floor": "5",
+          "beds": 1,
+          "dp": 318540,
+          "years": 12
+        },
+        "hook": "غرفة نوم وتراس 25 م²",
+        "caption": "تراس 25.3 م²… لشقة غرفة نوم واحدة.\n\nTerrace Apartment في Club Views – سراي، من مدينة مصر: 93.3 م² مباني في الدور الخامس، وغرفة نوم واحدة، وتراس 25.3 م². ده أكبر تراس في شقق الغرفة الواحدة المتاحة في Club Views حسب آخر تحديث عندنا.\n\nقعدة برّه في الهوا… من غير ما تنزل الدور الأرضي.\n\n🏢 Terrace Apartment – Club Views، سراي\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 93.3 م² + تراس 25.3 م²\n💳 مقدم 5% = 318,540 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"تراس\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #ClubViews #شقة_بتراس #TerraceApartment #شقة_غرفة_نوم #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-09.jpg",
+        "source_photo": "sarai/sarai-012.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T07:00:00Z",
+          "post_id": "108430475234604_1160220316764939"
+        },
+        "ig": {
+          "status": "published",
+          "media_id": "18040446746887504",
+          "published_at_utc": "2026-12-14T07:04:00Z"
+        }
+      }
+    },
+    "10": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p10",
+        "unit": {
+          "project": "Taj City",
+          "sub": "ÉTAJE",
+          "type": "Typical APT",
+          "bua": 53,
+          "terrace": 0,
+          "garden": 0,
+          "roof": 0,
+          "floor": "5",
+          "beds": 1,
+          "dp": 297351,
+          "years": 10
+        },
+        "hook": "53 م² لغرفة نوم واحدة",
+        "caption": "53 م²… أكبر مساحة لشقة غرفة نوم في ÉTAJE.\n\nشقة غرفة نوم في ÉTAJE – تاج سيتي، من مدينة مصر، في الدور الخامس. من 112 شقة غرفة نوم متاحة في ÉTAJE، دي من أكبرهم مساحة حسب آخر تحديث عندنا.\n\n🏢 Typical Apartment – ÉTAJE، تاج سيتي\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 53 م²\n💳 مقدم 5% = 297,351 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"ÉTAJE 53\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #ETAJE #شقة_غرفة_نوم #شقق_للبيع #تقسيط_10_سنين #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-10.jpg",
+        "source_photo": "taj-city/taj-013.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T08:00:00Z",
+          "post_id": "108430475234604_1160220390098265"
+        },
+        "ig": {
+          "status": "published",
+          "media_id": "17889501945513571",
+          "published_at_utc": "2026-12-14T08:03:00Z"
+        }
+      }
+    },
+    "11": {
+      "post": {
+        "kind": "educational",
+        "hook": "دوبلكس بجنينة: المقدم في كل مشروع",
+        "caption": "Garden Duplex: دورين، وجنينة، ومدخل خاص… المقدم بيبدأ من كام؟\n\nأقل مقدم لدوبلكس بجنينة في كل مشروع حسب آخر تحديث عندنا:\n\n🏡 The Butterfly | 3 غرف | 165 م² + جنينة 66 م² | 💳 679,583 جنيه | 12 سنة\n🏡 تلالا | 3 غرف | 168 م² + جنينة 34.8 م² | 💳 828,951 جنيه | 15 سنة\n🏡 ELAN – سراي | 4 غرف | 206.38 م² + جنينة 117.15 م² | 💳 928,350 جنيه | 12 سنة\n🏡 esse residence – سراي | 4 غرف | 205.52 م² + جنينة 125.723 م² | 💳 962,335 جنيه | 12 سنة\n🏡 Sheya Residence – سراي | 4 غرف | 206.38 م² + جنينة 119.292 م² | 💳 989,960 جنيه | 12 سنة\n🏡 Sarai S1 – سراي | 4 غرف | 337 م² + جنينة 124.52 م² | 💳 1,512,945 جنيه | 12 سنة\n\n(المقدم = 5%، والمدة = أقصى مدة تقسيط)\n\nلو 3 غرف كفاية: The Butterfly وتلالا. لو محتاج 4 غرف: سراي فيها 3 اختيارات تحت المليون.\n\nابعت \"دوبلكس جنينة\" على واتساب، ونبعتلك المتاح بالمخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات أو مشروعي The Butterfly وتلالا)\n\n#جاردن_دوبلكس #GardenDuplex #دوبلكس_بجنينة #سراي #TheButterfly #تلالا #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-11.jpg",
+        "source_photo": "sarai/sarai-048.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T09:00:00Z",
+          "post_id": "108430475234604_1160220453431592"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "12": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p12",
+        "unit": {
+          "project": "Talala",
+          "sub": "TALALA",
+          "type": "Town House",
+          "bua": 172.8,
+          "terrace": 0,
+          "garden": 130.5,
+          "roof": 0,
+          "floor": "V",
+          "beds": 3,
+          "dp": 1073700,
+          "years": 15
+        },
+        "hook": "تاون هاوس بجنينة خاصة في تلالا",
+        "caption": "تاون هاوس… وتقسيط لحد 15 سنة.\n\nTown House في تلالا من مدينة مصر: 172.8 م² مباني، و3 غرف نوم، وجنينة 130.5 م². ودي أقل مقدم لتاون هاوس في تلالا حسب آخر تحديث عندنا.\n\nبيت بمدخل خاص وجنينة، والمدة الأطول في التقسيط بين مشروعاتنا.\n\n🏡 Town House – تلالا\n🛏 3 غرف نوم\n📐 مساحة مباني 172.8 م²\n🌳 جنينة 130.5 م²\n💳 مقدم 5% = 1,073,700 جنيه\n🗓 تقسيط حتى 15 سنة\n\nابعت \"تاون تلالا\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع تلالا)\n\n#تلالا #Talala #تاون_هاوس #TownHouse #فيلا_بجنينة #تقسيط_15_سنة #مدينة_مصر #MadinetMasr",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-12.jpg",
+        "source_photo": "sarai/sarai-049.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T10:00:00Z",
+          "post_id": "108430475234604_1160220513431586"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      },
+      "story": {
+        "unit_key": "p12",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/story-12.jpg",
+        "source_photo": "sarai/sarai-030.jpg",
+        "fb": {
+          "status": "pending"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "13": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p13",
+        "unit": {
+          "project": "Sarai",
+          "sub": "Sheya Residence",
+          "type": "Typical DP",
+          "bua": 205.64,
+          "terrace": 0,
+          "garden": 0,
+          "roof": 0,
+          "floor": "2",
+          "beds": 4,
+          "dp": 920312,
+          "years": 12
+        },
+        "hook": "دوبلكس 4 غرف… واحد بس في شيا",
+        "caption": "دوبلكس 4 غرف… والوحيد من نوعه في Sheya Residence.\n\nTypical Duplex في Sheya Residence – سراي، من مدينة مصر: 205.64 م² على دورين بيبدأوا من الدور التاني، و4 غرف نوم. ده الدوبلكس الوحيد من النوع ده المتاح في Sheya Residence حسب آخر تحديث عندنا.\n\nدور للمعيشة والضيوف، ودور للنوم والهدوء.\n\n🏢 Typical Duplex – Sheya Residence، سراي\n🛏 4 غرف نوم\n📐 مساحة مباني 205.64 م²\n💳 مقدم 5% = 920,312 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"Sheya DP\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #SheyaResidence #دوبلكس #TypicalDuplex #شقة_4_غرف #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-13.jpg",
+        "source_photo": "sarai/sarai-029.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T11:00:00Z",
+          "post_id": "108430475234604_1160221473431490"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      },
+      "reel": {
+        "unit_key": "r13",
+        "unit": {
+          "project": "Butterfly",
+          "sub": "The Butterfly",
+          "type": "Stand Alone",
+          "bua": 240,
+          "terrace": 0,
+          "garden": 280,
+          "roof": 39.5,
+          "floor": "V",
+          "beds": 5,
+          "dp": 1776397,
+          "years": 12
+        },
+        "caption": "جنينة 280 م² حوالين فيلا مستقلة 🏡\n\nStand Alone Villa في The Butterfly من مدينة مصر، ودي أكبر جنينة في الفيلات المستقلة 5 غرف المتاحة في The Butterfly حسب آخر تحديث عندنا\n🛏 5 غرف نوم\n📐 مساحة مباني 240 م² + جنينة 280 م² + روف 39.5 م²\n💳 مقدم 5% = 1,776,397 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"280\" على واتساب أو كلمنا.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصور من مجتمعات مدينة مصر للتوضيح، وليست صور الوحدة أو مشروع The Butterfly)\n\n#ذا_بترفلاي #TheButterfly #فيلا_مستقلة #فيلا_5_غرف #reels #ريلز",
+        "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/reel-13.mp4",
+        "source_photos": [
+          "sarai/sarai-036.jpg",
+          "sarai/sarai-003.jpg",
+          "sarai/sarai-047.jpg",
+          "sarai/sarai-024.jpg"
+        ],
+        "fb": {
+          "status": "pending"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "14": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p14",
+        "unit": {
+          "project": "Sarai",
+          "sub": "esse residence",
+          "type": "Garden APT",
+          "bua": 158.03,
+          "terrace": 0,
+          "garden": 95.25,
+          "roof": 0,
+          "floor": "Ground",
+          "beds": 3,
+          "dp": 743750,
+          "years": 12
+        },
+        "hook": "158 م² على الأرض بجنينة خاصة",
+        "caption": "158.03 م² في الدور الأرضي… وجنينة 95.25 م².\n\nGarden Apartment في esse residence – سراي، من مدينة مصر، و3 غرف نوم. دي أكبر مساحة مباني في شقق الـ 3 غرف بجنينة المتاحة في esse residence حسب آخر تحديث عندنا.\n\nمساحة شقة كبيرة، وباب على جنينة… من غير سلم.\n\n🌿 Garden Apartment – esse residence، سراي\n🛏 3 غرف نوم\n📐 مساحة مباني 158.03 م²\n🌳 جنينة 95.25 م²\n💳 مقدم 5% = 743,750 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"158\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #esseResidence #شقة_بجنينة #GardenApartment #شقة_3_غرف #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-14.jpg",
+        "source_photo": "sarai/sarai-043.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T12:00:00Z",
+          "post_id": "108430475234604_1160221516764819"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "15": {
+      "post": {
+        "kind": "educational",
+        "hook": "تاون هاوس: أقل مقدم في كل مشروع",
+        "caption": "Town House: فيلا بحيطة مشتركة… والمقدم بيبدأ من كام؟\n\nأقل مقدم لتاون هاوس في كل مشروع حسب آخر تحديث عندنا:\n\n🏡 Club Views – سراي | 3 غرف | 152 م² | 💳 924,113 جنيه | 12 سنة\n🏡 RAI – سراي | 3 غرف | 160 م² | 💳 979,452 جنيه | 12 سنة\n🏡 Rai Valleys – سراي | 5 غرف | 206 م² | 💳 1,009,829 جنيه | 12 سنة\n🏡 The Butterfly | 5 غرف | 248 م² | 💳 1,043,212 جنيه | 12 سنة\n🏡 تلالا | 3 غرف | 172.8 م² | 💳 1,073,700 جنيه | 15 سنة\n\n(المقدم = 5%، والمدة = أقصى مدة تقسيط)\n\nالفرق بين أول وآخر اختيار أقل من 150 ألف جنيه في المقدم، بس عدد الغرف بيفرق من 3 لـ 5.\n\nابعت \"تاون هاوس\" واسم المشروع على واتساب، ونبعتلك المتاح بالمخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات أو مشروعي The Butterfly وتلالا)\n\n#تاون_هاوس #TownHouse #فيلات_للبيع #سراي #TheButterfly #تلالا #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-15.jpg",
+        "source_photo": "sarai/sarai-033.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T13:00:00Z",
+          "post_id": "108430475234604_1160221556764815"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "16": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p16",
+        "unit": {
+          "project": "Sarai",
+          "sub": "ELAN",
+          "type": "Typical APT",
+          "bua": 113.15,
+          "terrace": 0,
+          "garden": 0,
+          "roof": 0,
+          "floor": "2",
+          "beds": 2,
+          "dp": 456696,
+          "years": 12
+        },
+        "hook": "غرفتين في دور متكرر… واحدة بس في إيلان",
+        "caption": "في ELAN… شقة غرفتين واحدة بس في دور متكرر.\n\nTypical Apartment في ELAN – سراي، من مدينة مصر: 113.15 م² في الدور التاني، وغرفتين نوم. دي الـ Typical Apartment الوحيدة بغرفتين المتاحة في ELAN حسب آخر تحديث عندنا.\n\n🏢 Typical Apartment – ELAN، سراي\n🛏 غرفتين نوم\n📐 مساحة مباني 113.15 م²\n💳 مقدم 5% = 456,696 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"ELAN 2\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #ELAN #شقة_غرفتين #شقق_للبيع #مقدم_5 #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-16.jpg",
+        "source_photo": "sarai/sarai-052.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T14:00:00Z",
+          "post_id": "108430475234604_1160221603431477"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "17": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p17",
+        "unit": {
+          "project": "Butterfly",
+          "sub": "The Butterfly",
+          "type": "S Villa A",
+          "bua": 212,
+          "terrace": 0,
+          "garden": 138,
+          "roof": 0,
+          "floor": "V",
+          "beds": 4,
+          "dp": 1217987,
+          "years": 12
+        },
+        "hook": "4 غرف وجنينة 138 م²",
+        "caption": "من 15 S Villa A متاحة في The Butterfly… دي اللي جنينتها الأكبر.\n\nS Villa A في The Butterfly من مدينة مصر: 212 م² مباني، و4 غرف نوم، وجنينة 138 م² حسب آخر تحديث عندنا.\n\nنفس الفيلا ونفس المساحة… بس براح أكبر حواليك.\n\n🏡 S Villa A – The Butterfly\n🛏 4 غرف نوم\n📐 مساحة مباني 212 م²\n🌳 جنينة 138 م²\n💳 مقدم 5% = 1,217,987 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"138\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع The Butterfly)\n\n#ذا_بترفلاي #TheButterfly #SVilla #فيلا_4_غرف #فيلا_بجنينة #تقسيط_12_سنة #مدينة_مصر #MadinetMasr",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-17.jpg",
+        "source_photo": "sarai/sarai-026.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T15:00:00Z",
+          "post_id": "108430475234604_1160221736764797"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      },
+      "story": {
+        "unit_key": "p17",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/story-17.jpg",
+        "source_photo": "sarai/sarai-039.jpg",
+        "fb": {
+          "status": "pending"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "18": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p18",
+        "unit": {
+          "project": "Sarai",
+          "sub": "Club Views",
+          "type": "Terrace APT",
+          "bua": 158.2,
+          "terrace": 5.2,
+          "garden": 0,
+          "roof": 0,
+          "floor": "4",
+          "beds": 3,
+          "dp": 651124,
+          "years": 12
+        },
+        "hook": "3 غرف بتراس في الدور الرابع",
+        "caption": "158.2 م² لـ 3 غرف… وتراس.\n\nTerrace Apartment في Club Views – سراي، من مدينة مصر: 3 غرف نوم في الدور الرابع، و158.2 م² مباني، وتراس 5.2 م². ومتاح منها 4 بس في Club Views حسب آخر تحديث عندنا.\n\n🏢 Terrace Apartment – Club Views، سراي\n🛏 3 غرف نوم\n📐 مساحة مباني 158.2 م² + تراس 5.2 م²\n💳 مقدم 5% = 651,124 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"Club 158\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #ClubViews #شقة_3_غرف #شقة_بتراس #TerraceApartment #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-18.jpg",
+        "source_photo": "sarai/sarai-010.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T16:00:00Z",
+          "post_id": "108430475234604_1160221793431458"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      },
+      "reel": {
+        "unit_key": "r18",
+        "unit": {
+          "project": "Sarai",
+          "sub": "ELM TREE PARK",
+          "type": "Garden APT",
+          "bua": 125.1,
+          "terrace": 0,
+          "garden": 357,
+          "roof": 0,
+          "floor": "Ground",
+          "beds": 3,
+          "dp": 731464,
+          "years": 12
+        },
+        "caption": "الجنينة تقريباً 3 أضعاف الشقة 🌿\n\nGarden Apartment في ELM TREE PARK – سراي، من مدينة مصر، ودي أكبر جنينة في الشقق بجنينة المتاحة في ELM TREE PARK حسب آخر تحديث عندنا\n🛏 3 غرف نوم\n📐 مساحة مباني 125.1 م² + جنينة 357 م²\n💳 مقدم 5% = 731,464 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"357\" على واتساب أو كلمنا.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصور من مجتمع سراي للتوضيح، وليست صور الوحدة)\n\n#سراي #Sarai #ElmTreePark #شقة_بجنينة #GardenApartment #reels #ريلز",
+        "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/reel-18.mp4",
+        "source_photos": [
+          "sarai/sarai-023.jpg",
+          "sarai/sarai-032.jpg",
+          "sarai/sarai-004.jpg",
+          "sarai/sarai-053.jpg"
+        ],
+        "fb": {
+          "status": "pending"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "19": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p19",
+        "unit": {
+          "project": "Talala",
+          "sub": "TALALA",
+          "type": "Garden APT",
+          "bua": 200.4,
+          "terrace": 0,
+          "garden": 117.4,
+          "roof": 0,
+          "floor": "Ground",
+          "beds": 4,
+          "dp": 1020434,
+          "years": 15
+        },
+        "hook": "4 غرف على الأرض بجنينة في تلالا",
+        "caption": "4 غرف نوم و200.4 م²… كلهم على دور واحد.\n\nGarden Apartment في تلالا من مدينة مصر: 4 غرف نوم، و200.4 م² مباني، وجنينة 117.4 م². دي أكبر مساحة مباني في شقق الـ 4 غرف بجنينة المتاحة في تلالا حسب آخر تحديث عندنا.\n\nمساحة قريبة من الفيلا… من غير سلالم.\n\n🌿 Garden Apartment – تلالا\n🛏 4 غرف نوم\n📐 مساحة مباني 200.4 م²\n🌳 جنينة 117.4 م²\n💳 مقدم 5% = 1,020,434 جنيه\n🗓 تقسيط حتى 15 سنة\n\nابعت \"200\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع تلالا)\n\n#تلالا #Talala #شقة_بجنينة #شقة_4_غرف #GardenApartment #تقسيط_15_سنة #مدينة_مصر #MadinetMasr",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-19.jpg",
+        "source_photo": "sarai/sarai-025.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T17:00:00Z",
+          "post_id": "108430475234604_1160222726764698"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "20": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p20",
+        "unit": {
+          "project": "Sarai",
+          "sub": "esse residence",
+          "type": "Garden DP",
+          "bua": 205.52,
+          "terrace": 0,
+          "garden": 125.723,
+          "roof": 0,
+          "floor": "Ground",
+          "beds": 4,
+          "dp": 962335,
+          "years": 12
+        },
+        "hook": "دوبلكس بجنينة واحد بس في إيسي",
+        "caption": "Garden Duplex واحد بس متاح في esse residence.\n\nدوبلكس في esse residence – سراي، من مدينة مصر: 205.52 م² مباني على دورين، و4 غرف نوم، وجنينة خاصة 125.723 م². ده الوحيد من نوعه المتاح في esse residence حسب آخر تحديث عندنا.\n\n🏡 Garden Duplex – esse residence، سراي\n🛏 4 غرف نوم\n📐 مساحة مباني 205.52 م²\n🌳 جنينة 125.723 م²\n💳 مقدم 5% = 962,335 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"esse DP\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #esseResidence #جاردن_دوبلكس #GardenDuplex #دوبلكس_بجنينة #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-20.jpg",
+        "source_photo": "sarai/sarai-054.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T18:00:00Z",
+          "post_id": "108430475234604_1160222783431359"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      },
+      "story": {
+        "unit_key": "p20",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/story-20.jpg",
+        "source_photo": "sarai/sarai-038.jpg",
+        "fb": {
+          "status": "pending"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "21": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p21",
+        "unit": {
+          "project": "Taj City",
+          "sub": "Kinda res.",
+          "type": "Stand Alone",
+          "bua": 460,
+          "terrace": 0,
+          "garden": 0,
+          "roof": 0,
+          "floor": "V",
+          "beds": 5,
+          "dp": 3893067,
+          "years": 10
+        },
+        "hook": "460 م² لعيلة كبيرة",
+        "caption": "5 غرف نوم على 460 م² مباني.\n\nStand Alone Villa في Kinda – تاج سيتي، من مدينة مصر. دي أكبر مساحة مباني في كل الفيلات اللي بنعرضها في تاج سيتي حسب آخر تحديث عندنا.\n\nلعيلة كبيرة، أو لحد محتاج مساحة للشغل والضيوف جوّه نفس البيت.\n\n🏡 Stand Alone Villa – Kinda، تاج سيتي\n🛏 5 غرف نوم\n📐 مساحة مباني 460 م²\n💳 مقدم 5% = 3,893,067 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"Kinda 460\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #Kinda #فيلا_مستقلة #فيلا_5_غرف #StandAloneVilla #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-21.jpg",
+        "source_photo": "taj-city/taj-003.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T19:00:00Z",
+          "post_id": "108430475234604_1160222873431350"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      },
+      "reel": {
+        "unit_key": "r21",
+        "unit": {
+          "project": "Sarai",
+          "sub": "Sarai S1",
+          "type": "Garden DP",
+          "bua": 337,
+          "terrace": 0,
+          "garden": 124.52,
+          "roof": 28,
+          "floor": "2",
+          "beds": 4,
+          "dp": 1512945,
+          "years": 12
+        },
+        "caption": "337 م²… في دوبلكس، مش فيلا 👀\n\nGarden Duplex في Sarai S1 – سراي، من مدينة مصر، والوحيد المتاح من نوعه في Sarai S1 حسب آخر تحديث عندنا\n🛏 4 غرف نوم\n📐 مساحة مباني 337 م² + جنينة 124.52 م² + روف 28 م²\n💳 مقدم 5% = 1,512,945 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"337\" على واتساب أو كلمنا.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصور من مجتمع سراي للتوضيح، وليست صور الوحدة)\n\n#سراي #Sarai #GardenDuplex #دوبلكس_بجنينة #دوبلكس_4_غرف #reels #ريلز",
+        "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/reel-21.mp4",
+        "source_photos": [
+          "sarai/sarai-014.jpg",
+          "sarai/sarai-060.jpg",
+          "sarai/sarai-061.jpg",
+          "sarai/sarai-009.jpg"
+        ],
+        "fb": {
+          "status": "pending"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "22": {
+      "post": {
+        "kind": "educational",
+        "hook": "إس فيلا: المقدم في 5 أماكن",
+        "caption": "S Villa A… نفس المساحة تقريباً، والمقدم بيفرق حسب المكان.\n\nأقل مقدم لـ S Villa A في كل مكان حسب آخر تحديث عندنا:\n\n🏡 The Butterfly | 4 غرف | 212 م² | 💳 990,909 جنيه | 12 سنة\n🏡 Club Views – سراي | 4 غرف | 212 م² | 💳 1,050,177 جنيه | 12 سنة\n🏡 ELM TREE PARK – سراي | 3 غرف | 212 م² | 💳 1,053,888 جنيه | 12 سنة\n🏡 esse residence – سراي | 4 غرف | 212 م² | 💳 1,104,435 جنيه | 12 سنة\n🏡 تلالا | 3 غرف | 215.7 م² | 💳 1,197,178 جنيه | 15 سنة\n\n(المقدم = 5%، والمدة = أقصى مدة تقسيط)\n\nThe Butterfly الوحيدة تحت المليون، وتلالا الأطول في التقسيط.\n\nابعت \"S Villa\" واسم المشروع على واتساب، ونبعتلك المتاح بالمخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات أو مشروعي The Butterfly وتلالا)\n\n#SVilla #إس_فيلا #فيلات_للبيع #سراي #TheButterfly #تلالا #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-22.jpg",
+        "source_photo": "sarai/sarai-035.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T20:00:00Z",
+          "post_id": "108430475234604_1160222930098011"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
+    },
+    "23": {
+      "post": {
+        "kind": "unit",
+        "unit_key": "p23",
+        "unit": {
+          "project": "Taj City",
+          "sub": "Origami Golf",
+          "type": "Quatro",
+          "bua": 143.09,
+          "terrace": 0,
+          "garden": 108.9903,
+          "roof": 0,
+          "floor": "V",
+          "beds": 3,
+          "dp": 1142005,
+          "years": 10
+        },
+        "hook": "فيلا بجنينة 109 م² في أوريجامي جولف",
+        "caption": "فيلا بجنينة في Origami Golf… بمقدم أقل من 1.15 مليون.\n\nQuatro Villa في Origami Golf – تاج سيتي، من مدينة مصر: 143.09 م² مباني، و3 غرف نوم، وجنينة 108.99 م². ودي الكواترو الوحيدة المتاحة في Origami Golf حسب آخر تحديث عندنا.\n\n🏡 Quatro Villa – Origami Golf، تاج سيتي\n🛏 3 غرف نوم\n📐 مساحة مباني 143.09 م²\n🌳 جنينة 108.99 م²\n💳 مقدم 5% = 1,142,005 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"Quatro Golf\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #OrigamiGolf #كواترو #QuatroVilla #فيلا_بجنينة #القاهرة_الجديدة #مدينة_مصر",
+        "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-23.jpg",
+        "source_photo": "taj-city/taj-026.jpg",
+        "fb": {
+          "status": "scheduled",
+          "scheduled_publish_time_utc": "2026-12-14T21:00:00Z",
+          "post_id": "108430475234604_1160223030098001"
+        },
+        "ig": {
+          "status": "pending"
+        }
+      }
     }
-   }
   },
-  "01": {
-   "post": {
-    "kind": "educational",
-    "hook": "أصغر بيت بجنينة… بكام مقدم؟",
-    "caption": "ستوديو بباب على جنينة خاصة… المقدم بيبدأ من كام في كل مشروع؟\n\nGarden Studio = وحدة صغيرة في الدور الأرضي، ومعاها جنينة خاصة. أقل مقدم في كل مشروع حسب آخر تحديث عندنا:\n\n🌿 سراي – Sarai Royal Residence\n📐 38.4 م² + جنينة 28 م² | 💳 مقدم 5% = 183,976 جنيه | تقسيط حتى 12 سنة\n\n🌿 The Butterfly\n📐 40 م² + جنينة 26 م² | 💳 مقدم 5% = 205,030 جنيه | تقسيط حتى 12 سنة\n\n🌿 تاج سيتي – ÉTAJE\n📐 37 م² + جنينة 29 م² | 💳 مقدم 5% = 286,103 جنيه | تقسيط حتى 10 سنين\n\nفي التلاتة، الجنينة تقريباً قد مساحة الستوديو نفسه.\n\nابعت \"ستوديو\" واسم المشروع على واتساب، ونبعتلك المتاح بالمخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات أو مشروعي The Butterfly وتاج سيتي)\n\n#جاردن_ستوديو #GardenStudio #ستوديو_بجنينة #سراي #TheButterfly #تاج_سيتي #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-01.jpg",
-    "source_photo": "sarai/sarai-018.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-13T23:00:00Z",
-     "post_id": "108430475234604_1160218993431738"
-    },
-    "ig": {
-     "status": "published",
-     "media_id": "17921706402521485",
-     "published_at_utc": "2026-12-13T23:03:27Z"
-    }
-   }
-  },
-  "02": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p02",
-    "unit": {
-     "project": "Sarai",
-     "sub": "ELM TREE PARK",
-     "type": "Typical APT",
-     "bua": 124.9,
-     "terrace": 0,
-     "garden": 0,
-     "roof": 0,
-     "floor": "5",
-     "beds": 3,
-     "dp": 462904,
-     "years": 12
-    },
-    "hook": "3 غرف نوم في سراي بمقدم أقل من 463 ألف",
-    "caption": "3 غرف نوم… والمقدم أقل من 463 ألف جنيه.\n\nشقة 124.9 م² في ELM TREE PARK – سراي، من مدينة مصر، في الدور الخامس. ودي أقل مقدم لشقة 3 غرف في ELM TREE PARK حسب آخر تحديث عندنا.\n\nأوضة لكل طفل، ومساحة مش هتضيق عليك بعد كام سنة.\n\n🏢 Typical Apartment – ELM TREE PARK، سراي\n🛏 3 غرف نوم\n📐 مساحة مباني 124.9 م²\n💳 مقدم 5% = 462,904 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"ELM 3\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #ElmTreePark #شقة_3_غرف #شقق_للبيع #مقدم_5 #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-02.jpg",
-    "source_photo": "sarai/sarai-002.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T00:00:00Z",
-     "post_id": "108430475234604_1160219050098399"
-    },
-    "ig": {
-     "status": "published",
-     "media_id": "17903592801395276",
-     "published_at_utc": "2026-12-14T00:03:35Z"
-    }
-   }
-  },
-  "03": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p03",
-    "unit": {
-     "project": "Butterfly",
-     "sub": "The Butterfly",
-     "type": "Garden DP",
-     "bua": 165,
-     "terrace": 0,
-     "garden": 66,
-     "roof": 0,
-     "floor": "Ground",
-     "beds": 3,
-     "dp": 679583,
-     "years": 12
-    },
-    "hook": "دوبلكس بجنينة بأقل مقدم في بترفلاي",
-    "caption": "الدور الأرضي ليك… واللي فوقه كمان.\n\nGarden Duplex في The Butterfly من مدينة مصر: 165 م² مباني على دورين، و3 غرف نوم، وجنينة خاصة 66 م². ودي أقل مقدم لدوبلكس بجنينة في The Butterfly حسب آخر تحديث عندنا.\n\nإحساس الفيلا بمدخل وجنينة، بمقدم أقل من 680 ألف.\n\n🏡 Garden Duplex – The Butterfly\n🛏 3 غرف نوم\n📐 مساحة مباني 165 م²\n🌳 جنينة 66 م²\n💳 مقدم 5% = 679,583 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"دوبلكس 165\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع The Butterfly)\n\n#ذا_بترفلاي #TheButterfly #جاردن_دوبلكس #GardenDuplex #دوبلكس_بجنينة #تقسيط_12_سنة #مدينة_مصر #MadinetMasr",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-03.jpg",
-    "source_photo": "sarai/sarai-028.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T01:00:00Z",
-     "post_id": "108430475234604_1160219103431727"
-    },
-    "ig": {
-     "status": "published",
-     "media_id": "18604359457068875",
-     "published_at_utc": "2026-12-14T01:03:30Z"
-    }
-   }
-  },
-  "04": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p04",
-    "unit": {
-     "project": "Talala",
-     "sub": "TALALA",
-     "type": "Garden APT",
-     "bua": 72.2,
-     "terrace": 0,
-     "garden": 117,
-     "roof": 0,
-     "floor": "Ground",
-     "beds": 1,
-     "dp": 493785,
-     "years": 15
-    },
-    "hook": "جنينة 117 م² لغرفة نوم واحدة",
-    "caption": "الجنينة هنا أكبر من الشقة بـ 44.8 م².\n\nGarden Apartment في تلالا من مدينة مصر: غرفة نوم واحدة على 72.2 م² مباني، ومعاها جنينة خاصة 117 م². ودي أكبر جنينة لشقة غرفة نوم في تلالا حسب آخر تحديث عندنا.\n\nبيت صغير جوّه… ومساحة خضرا كبيرة برّه.\n\n🌿 Garden Apartment – تلالا\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 72.2 م²\n🌳 جنينة 117 م²\n💳 مقدم 5% = 493,785 جنيه\n🗓 تقسيط حتى 15 سنة\n\nابعت \"117\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع تلالا)\n\n#تلالا #Talala #شقة_بجنينة #GardenApartment #شقة_غرفة_نوم #تقسيط_15_سنة #مدينة_مصر #MadinetMasr",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-04.jpg",
-    "source_photo": "sarai/sarai-047.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T02:00:00Z",
-     "post_id": "108430475234604_1160219166765054"
-    },
-    "ig": {
-     "status": "published",
-     "media_id": "18111593435198723",
-     "published_at_utc": "2026-12-14T02:03:19Z"
-    }
-   }
-  },
-  "05": {
-   "post": {
-    "kind": "educational",
-    "hook": "شقة بتراس: يعني إيه؟",
-    "caption": "Terrace Apartment… يعني إيه، وتفرق في إيه عن الشقة العادية؟\n\nشقة في دور متكرر، بس معاها تراس مفتوح خاص بيها: مساحة برّه للقعدة والزرع، من غير جنينة أرضي ولا روف.\n\nعندنا الشقق دي متاحة في Club Views – سراي، وأقل مقدم لكل عدد غرف حسب آخر تحديث عندنا:\n\n🛏 غرفة نوم | 62.8 م² + تراس 5.8 م² | 💳 مقدم 5% = 251,704 جنيه\n🛏 غرفتين | 137.7 م² + تراس 9.7 م² | 💳 مقدم 5% = 527,946 جنيه\n🛏 3 غرف | 158.2 م² + تراس 5.2 م² | 💳 مقدم 5% = 651,124 جنيه\n🛏 4 غرف | 208 م² + تراس 29 م² | 💳 مقدم 5% = 790,832 جنيه\n🗓 التقسيط حتى 12 سنة\n\nابعت \"تراس\" وعدد الغرف على واتساب، ونبعتلك المتاح بالمخطط.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات)\n\n#شقة_بتراس #TerraceApartment #ClubViews #سراي #Sarai #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-05.jpg",
-    "source_photo": "sarai/sarai-022.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T03:00:00Z",
-     "post_id": "108430475234604_1160219233431714"
-    },
-    "ig": {
-     "status": "published",
-     "media_id": "18134579860848130",
-     "published_at": "2026-12-14T03:03:15Z"
-    }
-   }
-  },
-  "06": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p06",
-    "unit": {
-     "project": "Sarai",
-     "sub": "esse residence",
-     "type": "Typical APT",
-     "bua": 79.41,
-     "terrace": 0,
-     "garden": 0,
-     "roof": 0,
-     "floor": "5",
-     "beds": 1,
-     "dp": 306083,
-     "years": 12
-    },
-    "hook": "أول خطوة ليك في إيسي ريزيدنس",
-    "caption": "مقدم 306 ألف… وتبقى في esse residence.\n\nشقة غرفة نوم 79.41 م² في esse residence – سراي، من مدينة مصر، في الدور الخامس. ودي أقل مقدم في esse residence كلها حسب آخر تحديث عندنا.\n\n79 م² لغرفة نوم واحدة… مساحة تكفي اتنين من غير زحمة.\n\n🏢 Typical Apartment – esse residence، سراي\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 79.41 م²\n💳 مقدم 5% = 306,083 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"esse\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #esseResidence #شقة_غرفة_نوم #شقق_للبيع #مقدم_5 #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-06.jpg",
-    "source_photo": "sarai/sarai-008.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T04:00:00Z",
-     "post_id": "108430475234604_1160219326765038"
-    },
-    "ig": {
-     "status": "published",
-     "media_id": null,
-     "published_at": "2026-12-14T04:04:40Z",
-     "note": "call timed out; success confirmed via Windsor action history"
-    }
-   }
-  },
-  "07": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p07",
-    "unit": {
-     "project": "Sarai",
-     "sub": "Sarai Royal Residence",
-     "type": "Typical APT",
-     "bua": 126.25,
-     "terrace": 0,
-     "garden": 0,
-     "roof": 0,
-     "floor": "5",
-     "beds": 3,
-     "dp": 460448,
-     "years": 12
-    },
-    "hook": "أقل مقدم 3 غرف في رويال ريزيدنس",
-    "caption": "لو بتدور على 3 غرف في سراي… ابدأ من هنا.\n\nشقة 126.25 م² في Sarai Royal Residence من مدينة مصر، في الدور الخامس، و3 غرف نوم. ودي أقل مقدم من 85 شقة 3 غرف متاحة في Sarai Royal Residence حسب آخر تحديث عندنا.\n\n🏢 Typical Apartment – Sarai Royal Residence\n🛏 3 غرف نوم\n📐 مساحة مباني 126.25 م²\n💳 مقدم 5% = 460,448 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"رويال 3\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #SaraiRoyalResidence #شقة_3_غرف #شقق_للبيع #تقسيط_12_سنة #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-07.jpg",
-    "source_photo": "sarai/sarai-017.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T05:00:00Z",
-     "post_id": "108430475234604_1160220203431617"
-    },
-    "ig": {
-     "status": "failed",
-     "attempts": 3,
-     "last_attempt_utc": "2026-12-14T05:08Z",
-     "error": "Instagram unknown error via Windsor (image URL verified 200, 1080x1350 JPEG)"
-    }
-   }
-  },
-  "08": {
-   "post": {
-    "kind": "educational",
-    "hook": "غرفتين بجنينة: المقدم بيبدأ من كام؟",
-    "caption": "شقة غرفتين بجنينة خاصة… المقدم بيبدأ من كام؟\n\nأقل مقدم لـ Garden Apartment بغرفتين نوم في كل مشروع حسب آخر تحديث عندنا:\n\n🌿 Sarai Royal Residence – سراي | 102.6 م² + جنينة 94 م² | 💳 456,604 جنيه | 12 سنة\n🌿 The Butterfly | 104 م² + جنينة 190 م² | 💳 463,924 جنيه | 12 سنة\n🌿 ELM TREE PARK – سراي | 102 م² + جنينة 72 م² | 💳 468,599 جنيه | 12 سنة\n🌿 esse residence – سراي | 103.32 م² + جنينة 78.1 م² | 💳 474,298 جنيه | 12 سنة\n🌿 تلالا | 100.4 م² + جنينة 84 م² | 💳 561,516 جنيه | 15 سنة\n🌿 ELAN – سراي | 130.41 م² + جنينة 220.3 م² | 💳 647,000 جنيه | 12 سنة\n🌿 ÉTAJE – تاج سيتي | 109 م² + جنينة 104 م² | 💳 679,228 جنيه | 10 سنين\n\n(المقدم = 5%، والمدة = أقصى مدة تقسيط)\n\nأول 4 الفرق بينهم أقل من 18 ألف جنيه، بس الجنينة بتفرق من 72 لـ 190 م².\n\nابعت \"غرفتين جنينة\" على واتساب، ونبعتلك المتاح بالمخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات أو مشروعات The Butterfly وتلالا وتاج سيتي)\n\n#شقة_بجنينة #GardenApartment #شقة_غرفتين #سراي #TheButterfly #تلالا #تاج_سيتي #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-08.jpg",
-    "source_photo": "sarai/sarai-041.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T06:00:00Z",
-     "post_id": "108430475234604_1160220250098279"
-    },
-    "ig": {
-     "status": "failed",
-     "attempts": 1,
-     "last_attempt_utc": "2026-12-14T06:04Z",
-     "error": "Instagram unknown error via Windsor (image URL verified 200, 1080x1350 JPEG); 2nd hour in a row, likely IG 24h publishing limit (~25 feed posts+reels)"
-    }
-   }
-  },
-  "09": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p09",
-    "unit": {
-     "project": "Sarai",
-     "sub": "Club Views",
-     "type": "Terrace APT",
-     "bua": 93.3,
-     "terrace": 25.3,
-     "garden": 0,
-     "roof": 0,
-     "floor": "5",
-     "beds": 1,
-     "dp": 318540,
-     "years": 12
-    },
-    "hook": "غرفة نوم وتراس 25 م²",
-    "caption": "تراس 25.3 م²… لشقة غرفة نوم واحدة.\n\nTerrace Apartment في Club Views – سراي، من مدينة مصر: 93.3 م² مباني في الدور الخامس، وغرفة نوم واحدة، وتراس 25.3 م². ده أكبر تراس في شقق الغرفة الواحدة المتاحة في Club Views حسب آخر تحديث عندنا.\n\nقعدة برّه في الهوا… من غير ما تنزل الدور الأرضي.\n\n🏢 Terrace Apartment – Club Views، سراي\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 93.3 م² + تراس 25.3 م²\n💳 مقدم 5% = 318,540 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"تراس\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #ClubViews #شقة_بتراس #TerraceApartment #شقة_غرفة_نوم #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-09.jpg",
-    "source_photo": "sarai/sarai-012.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T07:00:00Z",
-     "post_id": "108430475234604_1160220316764939"
-    },
-    "ig": {
-     "status": "published",
-     "media_id": "18040446746887504",
-     "published_at_utc": "2026-12-14T07:04:00Z"
-    }
-   }
-  },
-  "10": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p10",
-    "unit": {
-     "project": "Taj City",
-     "sub": "ÉTAJE",
-     "type": "Typical APT",
-     "bua": 53,
-     "terrace": 0,
-     "garden": 0,
-     "roof": 0,
-     "floor": "5",
-     "beds": 1,
-     "dp": 297351,
-     "years": 10
-    },
-    "hook": "53 م² لغرفة نوم واحدة",
-    "caption": "53 م²… أكبر مساحة لشقة غرفة نوم في ÉTAJE.\n\nشقة غرفة نوم في ÉTAJE – تاج سيتي، من مدينة مصر، في الدور الخامس. من 112 شقة غرفة نوم متاحة في ÉTAJE، دي من أكبرهم مساحة حسب آخر تحديث عندنا.\n\n🏢 Typical Apartment – ÉTAJE، تاج سيتي\n🛏 غرفة نوم واحدة\n📐 مساحة مباني 53 م²\n💳 مقدم 5% = 297,351 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"ÉTAJE 53\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #ETAJE #شقة_غرفة_نوم #شقق_للبيع #تقسيط_10_سنين #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-10.jpg",
-    "source_photo": "taj-city/taj-013.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T08:00:00Z",
-     "post_id": "108430475234604_1160220390098265"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "11": {
-   "post": {
-    "kind": "educational",
-    "hook": "دوبلكس بجنينة: المقدم في كل مشروع",
-    "caption": "Garden Duplex: دورين، وجنينة، ومدخل خاص… المقدم بيبدأ من كام؟\n\nأقل مقدم لدوبلكس بجنينة في كل مشروع حسب آخر تحديث عندنا:\n\n🏡 The Butterfly | 3 غرف | 165 م² + جنينة 66 م² | 💳 679,583 جنيه | 12 سنة\n🏡 تلالا | 3 غرف | 168 م² + جنينة 34.8 م² | 💳 828,951 جنيه | 15 سنة\n🏡 ELAN – سراي | 4 غرف | 206.38 م² + جنينة 117.15 م² | 💳 928,350 جنيه | 12 سنة\n🏡 esse residence – سراي | 4 غرف | 205.52 م² + جنينة 125.723 م² | 💳 962,335 جنيه | 12 سنة\n🏡 Sheya Residence – سراي | 4 غرف | 206.38 م² + جنينة 119.292 م² | 💳 989,960 جنيه | 12 سنة\n🏡 Sarai S1 – سراي | 4 غرف | 337 م² + جنينة 124.52 م² | 💳 1,512,945 جنيه | 12 سنة\n\n(المقدم = 5%، والمدة = أقصى مدة تقسيط)\n\nلو 3 غرف كفاية: The Butterfly وتلالا. لو محتاج 4 غرف: سراي فيها 3 اختيارات تحت المليون.\n\nابعت \"دوبلكس جنينة\" على واتساب، ونبعتلك المتاح بالمخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات أو مشروعي The Butterfly وتلالا)\n\n#جاردن_دوبلكس #GardenDuplex #دوبلكس_بجنينة #سراي #TheButterfly #تلالا #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-11.jpg",
-    "source_photo": "sarai/sarai-048.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T09:00:00Z",
-     "post_id": "108430475234604_1160220453431592"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "12": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p12",
-    "unit": {
-     "project": "Talala",
-     "sub": "TALALA",
-     "type": "Town House",
-     "bua": 172.8,
-     "terrace": 0,
-     "garden": 130.5,
-     "roof": 0,
-     "floor": "V",
-     "beds": 3,
-     "dp": 1073700,
-     "years": 15
-    },
-    "hook": "تاون هاوس بجنينة خاصة في تلالا",
-    "caption": "تاون هاوس… وتقسيط لحد 15 سنة.\n\nTown House في تلالا من مدينة مصر: 172.8 م² مباني، و3 غرف نوم، وجنينة 130.5 م². ودي أقل مقدم لتاون هاوس في تلالا حسب آخر تحديث عندنا.\n\nبيت بمدخل خاص وجنينة، والمدة الأطول في التقسيط بين مشروعاتنا.\n\n🏡 Town House – تلالا\n🛏 3 غرف نوم\n📐 مساحة مباني 172.8 م²\n🌳 جنينة 130.5 م²\n💳 مقدم 5% = 1,073,700 جنيه\n🗓 تقسيط حتى 15 سنة\n\nابعت \"تاون تلالا\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع تلالا)\n\n#تلالا #Talala #تاون_هاوس #TownHouse #فيلا_بجنينة #تقسيط_15_سنة #مدينة_مصر #MadinetMasr",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-12.jpg",
-    "source_photo": "sarai/sarai-049.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T10:00:00Z",
-     "post_id": "108430475234604_1160220513431586"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   },
-   "story": {
-    "unit_key": "p12",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/story-12.jpg",
-    "source_photo": "sarai/sarai-030.jpg",
-    "fb": {
-     "status": "pending"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "13": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p13",
-    "unit": {
-     "project": "Sarai",
-     "sub": "Sheya Residence",
-     "type": "Typical DP",
-     "bua": 205.64,
-     "terrace": 0,
-     "garden": 0,
-     "roof": 0,
-     "floor": "2",
-     "beds": 4,
-     "dp": 920312,
-     "years": 12
-    },
-    "hook": "دوبلكس 4 غرف… واحد بس في شيا",
-    "caption": "دوبلكس 4 غرف… والوحيد من نوعه في Sheya Residence.\n\nTypical Duplex في Sheya Residence – سراي، من مدينة مصر: 205.64 م² على دورين بيبدأوا من الدور التاني، و4 غرف نوم. ده الدوبلكس الوحيد من النوع ده المتاح في Sheya Residence حسب آخر تحديث عندنا.\n\nدور للمعيشة والضيوف، ودور للنوم والهدوء.\n\n🏢 Typical Duplex – Sheya Residence، سراي\n🛏 4 غرف نوم\n📐 مساحة مباني 205.64 م²\n💳 مقدم 5% = 920,312 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"Sheya DP\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #SheyaResidence #دوبلكس #TypicalDuplex #شقة_4_غرف #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-13.jpg",
-    "source_photo": "sarai/sarai-029.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T11:00:00Z",
-     "post_id": "108430475234604_1160221473431490"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   },
-   "reel": {
-    "unit_key": "r13",
-    "unit": {
-     "project": "Butterfly",
-     "sub": "The Butterfly",
-     "type": "Stand Alone",
-     "bua": 240,
-     "terrace": 0,
-     "garden": 280,
-     "roof": 39.5,
-     "floor": "V",
-     "beds": 5,
-     "dp": 1776397,
-     "years": 12
-    },
-    "caption": "جنينة 280 م² حوالين فيلا مستقلة 🏡\n\nStand Alone Villa في The Butterfly من مدينة مصر، ودي أكبر جنينة في الفيلات المستقلة 5 غرف المتاحة في The Butterfly حسب آخر تحديث عندنا\n🛏 5 غرف نوم\n📐 مساحة مباني 240 م² + جنينة 280 م² + روف 39.5 م²\n💳 مقدم 5% = 1,776,397 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"280\" على واتساب أو كلمنا.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصور من مجتمعات مدينة مصر للتوضيح، وليست صور الوحدة أو مشروع The Butterfly)\n\n#ذا_بترفلاي #TheButterfly #فيلا_مستقلة #فيلا_5_غرف #reels #ريلز",
-    "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/reel-13.mp4",
-    "source_photos": [
-     "sarai/sarai-036.jpg",
-     "sarai/sarai-003.jpg",
-     "sarai/sarai-047.jpg",
-     "sarai/sarai-024.jpg"
-    ],
-    "fb": {
-     "status": "pending"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "14": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p14",
-    "unit": {
-     "project": "Sarai",
-     "sub": "esse residence",
-     "type": "Garden APT",
-     "bua": 158.03,
-     "terrace": 0,
-     "garden": 95.25,
-     "roof": 0,
-     "floor": "Ground",
-     "beds": 3,
-     "dp": 743750,
-     "years": 12
-    },
-    "hook": "158 م² على الأرض بجنينة خاصة",
-    "caption": "158.03 م² في الدور الأرضي… وجنينة 95.25 م².\n\nGarden Apartment في esse residence – سراي، من مدينة مصر، و3 غرف نوم. دي أكبر مساحة مباني في شقق الـ 3 غرف بجنينة المتاحة في esse residence حسب آخر تحديث عندنا.\n\nمساحة شقة كبيرة، وباب على جنينة… من غير سلم.\n\n🌿 Garden Apartment – esse residence، سراي\n🛏 3 غرف نوم\n📐 مساحة مباني 158.03 م²\n🌳 جنينة 95.25 م²\n💳 مقدم 5% = 743,750 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"158\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #esseResidence #شقة_بجنينة #GardenApartment #شقة_3_غرف #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-14.jpg",
-    "source_photo": "sarai/sarai-043.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T12:00:00Z",
-     "post_id": "108430475234604_1160221516764819"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "15": {
-   "post": {
-    "kind": "educational",
-    "hook": "تاون هاوس: أقل مقدم في كل مشروع",
-    "caption": "Town House: فيلا بحيطة مشتركة… والمقدم بيبدأ من كام؟\n\nأقل مقدم لتاون هاوس في كل مشروع حسب آخر تحديث عندنا:\n\n🏡 Club Views – سراي | 3 غرف | 152 م² | 💳 924,113 جنيه | 12 سنة\n🏡 RAI – سراي | 3 غرف | 160 م² | 💳 979,452 جنيه | 12 سنة\n🏡 Rai Valleys – سراي | 5 غرف | 206 م² | 💳 1,009,829 جنيه | 12 سنة\n🏡 The Butterfly | 5 غرف | 248 م² | 💳 1,043,212 جنيه | 12 سنة\n🏡 تلالا | 3 غرف | 172.8 م² | 💳 1,073,700 جنيه | 15 سنة\n\n(المقدم = 5%، والمدة = أقصى مدة تقسيط)\n\nالفرق بين أول وآخر اختيار أقل من 150 ألف جنيه في المقدم، بس عدد الغرف بيفرق من 3 لـ 5.\n\nابعت \"تاون هاوس\" واسم المشروع على واتساب، ونبعتلك المتاح بالمخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات أو مشروعي The Butterfly وتلالا)\n\n#تاون_هاوس #TownHouse #فيلات_للبيع #سراي #TheButterfly #تلالا #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-15.jpg",
-    "source_photo": "sarai/sarai-033.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T13:00:00Z",
-     "post_id": "108430475234604_1160221556764815"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "16": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p16",
-    "unit": {
-     "project": "Sarai",
-     "sub": "ELAN",
-     "type": "Typical APT",
-     "bua": 113.15,
-     "terrace": 0,
-     "garden": 0,
-     "roof": 0,
-     "floor": "2",
-     "beds": 2,
-     "dp": 456696,
-     "years": 12
-    },
-    "hook": "غرفتين في دور متكرر… واحدة بس في إيلان",
-    "caption": "في ELAN… شقة غرفتين واحدة بس في دور متكرر.\n\nTypical Apartment في ELAN – سراي، من مدينة مصر: 113.15 م² في الدور التاني، وغرفتين نوم. دي الـ Typical Apartment الوحيدة بغرفتين المتاحة في ELAN حسب آخر تحديث عندنا.\n\n🏢 Typical Apartment – ELAN، سراي\n🛏 غرفتين نوم\n📐 مساحة مباني 113.15 م²\n💳 مقدم 5% = 456,696 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"ELAN 2\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #ELAN #شقة_غرفتين #شقق_للبيع #مقدم_5 #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-16.jpg",
-    "source_photo": "sarai/sarai-052.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T14:00:00Z",
-     "post_id": "108430475234604_1160221603431477"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "17": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p17",
-    "unit": {
-     "project": "Butterfly",
-     "sub": "The Butterfly",
-     "type": "S Villa A",
-     "bua": 212,
-     "terrace": 0,
-     "garden": 138,
-     "roof": 0,
-     "floor": "V",
-     "beds": 4,
-     "dp": 1217987,
-     "years": 12
-    },
-    "hook": "4 غرف وجنينة 138 م²",
-    "caption": "من 15 S Villa A متاحة في The Butterfly… دي اللي جنينتها الأكبر.\n\nS Villa A في The Butterfly من مدينة مصر: 212 م² مباني، و4 غرف نوم، وجنينة 138 م² حسب آخر تحديث عندنا.\n\nنفس الفيلا ونفس المساحة… بس براح أكبر حواليك.\n\n🏡 S Villa A – The Butterfly\n🛏 4 غرف نوم\n📐 مساحة مباني 212 م²\n🌳 جنينة 138 م²\n💳 مقدم 5% = 1,217,987 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"138\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع The Butterfly)\n\n#ذا_بترفلاي #TheButterfly #SVilla #فيلا_4_غرف #فيلا_بجنينة #تقسيط_12_سنة #مدينة_مصر #MadinetMasr",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-17.jpg",
-    "source_photo": "sarai/sarai-026.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T15:00:00Z",
-     "post_id": "108430475234604_1160221736764797"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   },
-   "story": {
-    "unit_key": "p17",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/story-17.jpg",
-    "source_photo": "sarai/sarai-039.jpg",
-    "fb": {
-     "status": "pending"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "18": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p18",
-    "unit": {
-     "project": "Sarai",
-     "sub": "Club Views",
-     "type": "Terrace APT",
-     "bua": 158.2,
-     "terrace": 5.2,
-     "garden": 0,
-     "roof": 0,
-     "floor": "4",
-     "beds": 3,
-     "dp": 651124,
-     "years": 12
-    },
-    "hook": "3 غرف بتراس في الدور الرابع",
-    "caption": "158.2 م² لـ 3 غرف… وتراس.\n\nTerrace Apartment في Club Views – سراي، من مدينة مصر: 3 غرف نوم في الدور الرابع، و158.2 م² مباني، وتراس 5.2 م². ومتاح منها 4 بس في Club Views حسب آخر تحديث عندنا.\n\n🏢 Terrace Apartment – Club Views، سراي\n🛏 3 غرف نوم\n📐 مساحة مباني 158.2 م² + تراس 5.2 م²\n💳 مقدم 5% = 651,124 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"Club 158\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #ClubViews #شقة_3_غرف #شقة_بتراس #TerraceApartment #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-18.jpg",
-    "source_photo": "sarai/sarai-010.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T16:00:00Z",
-     "post_id": "108430475234604_1160221793431458"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   },
-   "reel": {
-    "unit_key": "r18",
-    "unit": {
-     "project": "Sarai",
-     "sub": "ELM TREE PARK",
-     "type": "Garden APT",
-     "bua": 125.1,
-     "terrace": 0,
-     "garden": 357,
-     "roof": 0,
-     "floor": "Ground",
-     "beds": 3,
-     "dp": 731464,
-     "years": 12
-    },
-    "caption": "الجنينة تقريباً 3 أضعاف الشقة 🌿\n\nGarden Apartment في ELM TREE PARK – سراي، من مدينة مصر، ودي أكبر جنينة في الشقق بجنينة المتاحة في ELM TREE PARK حسب آخر تحديث عندنا\n🛏 3 غرف نوم\n📐 مساحة مباني 125.1 م² + جنينة 357 م²\n💳 مقدم 5% = 731,464 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"357\" على واتساب أو كلمنا.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصور من مجتمع سراي للتوضيح، وليست صور الوحدة)\n\n#سراي #Sarai #ElmTreePark #شقة_بجنينة #GardenApartment #reels #ريلز",
-    "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/reel-18.mp4",
-    "source_photos": [
-     "sarai/sarai-023.jpg",
-     "sarai/sarai-032.jpg",
-     "sarai/sarai-004.jpg",
-     "sarai/sarai-053.jpg"
-    ],
-    "fb": {
-     "status": "pending"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "19": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p19",
-    "unit": {
-     "project": "Talala",
-     "sub": "TALALA",
-     "type": "Garden APT",
-     "bua": 200.4,
-     "terrace": 0,
-     "garden": 117.4,
-     "roof": 0,
-     "floor": "Ground",
-     "beds": 4,
-     "dp": 1020434,
-     "years": 15
-    },
-    "hook": "4 غرف على الأرض بجنينة في تلالا",
-    "caption": "4 غرف نوم و200.4 م²… كلهم على دور واحد.\n\nGarden Apartment في تلالا من مدينة مصر: 4 غرف نوم، و200.4 م² مباني، وجنينة 117.4 م². دي أكبر مساحة مباني في شقق الـ 4 غرف بجنينة المتاحة في تلالا حسب آخر تحديث عندنا.\n\nمساحة قريبة من الفيلا… من غير سلالم.\n\n🌿 Garden Apartment – تلالا\n🛏 4 غرف نوم\n📐 مساحة مباني 200.4 م²\n🌳 جنينة 117.4 م²\n💳 مقدم 5% = 1,020,434 جنيه\n🗓 تقسيط حتى 15 سنة\n\nابعت \"200\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع تلالا)\n\n#تلالا #Talala #شقة_بجنينة #شقة_4_غرف #GardenApartment #تقسيط_15_سنة #مدينة_مصر #MadinetMasr",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-19.jpg",
-    "source_photo": "sarai/sarai-025.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T17:00:00Z",
-     "post_id": "108430475234604_1160222726764698"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "20": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p20",
-    "unit": {
-     "project": "Sarai",
-     "sub": "esse residence",
-     "type": "Garden DP",
-     "bua": 205.52,
-     "terrace": 0,
-     "garden": 125.723,
-     "roof": 0,
-     "floor": "Ground",
-     "beds": 4,
-     "dp": 962335,
-     "years": 12
-    },
-    "hook": "دوبلكس بجنينة واحد بس في إيسي",
-    "caption": "Garden Duplex واحد بس متاح في esse residence.\n\nدوبلكس في esse residence – سراي، من مدينة مصر: 205.52 م² مباني على دورين، و4 غرف نوم، وجنينة خاصة 125.723 م². ده الوحيد من نوعه المتاح في esse residence حسب آخر تحديث عندنا.\n\n🏡 Garden Duplex – esse residence، سراي\n🛏 4 غرف نوم\n📐 مساحة مباني 205.52 م²\n🌳 جنينة 125.723 م²\n💳 مقدم 5% = 962,335 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"esse DP\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #esseResidence #جاردن_دوبلكس #GardenDuplex #دوبلكس_بجنينة #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-20.jpg",
-    "source_photo": "sarai/sarai-054.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T18:00:00Z",
-     "post_id": "108430475234604_1160222783431359"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   },
-   "story": {
-    "unit_key": "p20",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/story-20.jpg",
-    "source_photo": "sarai/sarai-038.jpg",
-    "fb": {
-     "status": "pending"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "21": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p21",
-    "unit": {
-     "project": "Taj City",
-     "sub": "Kinda res.",
-     "type": "Stand Alone",
-     "bua": 460,
-     "terrace": 0,
-     "garden": 0,
-     "roof": 0,
-     "floor": "V",
-     "beds": 5,
-     "dp": 3893067,
-     "years": 10
-    },
-    "hook": "460 م² لعيلة كبيرة",
-    "caption": "5 غرف نوم على 460 م² مباني.\n\nStand Alone Villa في Kinda – تاج سيتي، من مدينة مصر. دي أكبر مساحة مباني في كل الفيلات اللي بنعرضها في تاج سيتي حسب آخر تحديث عندنا.\n\nلعيلة كبيرة، أو لحد محتاج مساحة للشغل والضيوف جوّه نفس البيت.\n\n🏡 Stand Alone Villa – Kinda، تاج سيتي\n🛏 5 غرف نوم\n📐 مساحة مباني 460 م²\n💳 مقدم 5% = 3,893,067 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"Kinda 460\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #Kinda #فيلا_مستقلة #فيلا_5_غرف #StandAloneVilla #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-21.jpg",
-    "source_photo": "taj-city/taj-003.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T19:00:00Z",
-     "post_id": "108430475234604_1160222873431350"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   },
-   "reel": {
-    "unit_key": "r21",
-    "unit": {
-     "project": "Sarai",
-     "sub": "Sarai S1",
-     "type": "Garden DP",
-     "bua": 337,
-     "terrace": 0,
-     "garden": 124.52,
-     "roof": 28,
-     "floor": "2",
-     "beds": 4,
-     "dp": 1512945,
-     "years": 12
-    },
-    "caption": "337 م²… في دوبلكس، مش فيلا 👀\n\nGarden Duplex في Sarai S1 – سراي، من مدينة مصر، والوحيد المتاح من نوعه في Sarai S1 حسب آخر تحديث عندنا\n🛏 4 غرف نوم\n📐 مساحة مباني 337 م² + جنينة 124.52 م² + روف 28 م²\n💳 مقدم 5% = 1,512,945 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"337\" على واتساب أو كلمنا.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصور من مجتمع سراي للتوضيح، وليست صور الوحدة)\n\n#سراي #Sarai #GardenDuplex #دوبلكس_بجنينة #دوبلكس_4_غرف #reels #ريلز",
-    "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/reel-21.mp4",
-    "source_photos": [
-     "sarai/sarai-014.jpg",
-     "sarai/sarai-060.jpg",
-     "sarai/sarai-061.jpg",
-     "sarai/sarai-009.jpg"
-    ],
-    "fb": {
-     "status": "pending"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "22": {
-   "post": {
-    "kind": "educational",
-    "hook": "إس فيلا: المقدم في 5 أماكن",
-    "caption": "S Villa A… نفس المساحة تقريباً، والمقدم بيفرق حسب المكان.\n\nأقل مقدم لـ S Villa A في كل مكان حسب آخر تحديث عندنا:\n\n🏡 The Butterfly | 4 غرف | 212 م² | 💳 990,909 جنيه | 12 سنة\n🏡 Club Views – سراي | 4 غرف | 212 م² | 💳 1,050,177 جنيه | 12 سنة\n🏡 ELM TREE PARK – سراي | 3 غرف | 212 م² | 💳 1,053,888 جنيه | 12 سنة\n🏡 esse residence – سراي | 4 غرف | 212 م² | 💳 1,104,435 جنيه | 12 سنة\n🏡 تلالا | 3 غرف | 215.7 م² | 💳 1,197,178 جنيه | 15 سنة\n\n(المقدم = 5%، والمدة = أقصى مدة تقسيط)\n\nThe Butterfly الوحيدة تحت المليون، وتلالا الأطول في التقسيط.\n\nابعت \"S Villa\" واسم المشروع على واتساب، ونبعتلك المتاح بالمخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة أي من الوحدات أو مشروعي The Butterfly وتلالا)\n\n#SVilla #إس_فيلا #فيلات_للبيع #سراي #TheButterfly #تلالا #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-22.jpg",
-    "source_photo": "sarai/sarai-035.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T20:00:00Z",
-     "post_id": "108430475234604_1160222930098011"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  },
-  "23": {
-   "post": {
-    "kind": "unit",
-    "unit_key": "p23",
-    "unit": {
-     "project": "Taj City",
-     "sub": "Origami Golf",
-     "type": "Quatro",
-     "bua": 143.09,
-     "terrace": 0,
-     "garden": 108.9903,
-     "roof": 0,
-     "floor": "V",
-     "beds": 3,
-     "dp": 1142005,
-     "years": 10
-    },
-    "hook": "فيلا بجنينة 109 م² في أوريجامي جولف",
-    "caption": "فيلا بجنينة في Origami Golf… بمقدم أقل من 1.15 مليون.\n\nQuatro Villa في Origami Golf – تاج سيتي، من مدينة مصر: 143.09 م² مباني، و3 غرف نوم، وجنينة 108.99 م². ودي الكواترو الوحيدة المتاحة في Origami Golf حسب آخر تحديث عندنا.\n\n🏡 Quatro Villa – Origami Golf، تاج سيتي\n🛏 3 غرف نوم\n📐 مساحة مباني 143.09 م²\n🌳 جنينة 108.99 م²\n💳 مقدم 5% = 1,142,005 جنيه\n🗓 تقسيط حتى 10 سنين\n\nابعت \"Quatro Golf\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة)\n\n#تاج_سيتي #TajCity #OrigamiGolf #كواترو #QuatroVilla #فيلا_بجنينة #القاهرة_الجديدة #مدينة_مصر",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-14/post-23.jpg",
-    "source_photo": "taj-city/taj-026.jpg",
-    "fb": {
-     "status": "scheduled",
-     "scheduled_publish_time_utc": "2026-12-14T21:00:00Z",
-     "post_id": "108430475234604_1160223030098001"
-    },
-    "ig": {
-     "status": "pending"
-    }
-   }
-  }
- },
- "fb_scheduled_verified_at": "2026-12-14 00:2x Cairo: 23 scheduled posts listed and re-read, times 01:00-23:00 Cairo match, captions match plan."
+  "fb_scheduled_verified_at": "2026-12-14 00:2x Cairo: 23 scheduled posts listed and re-read, times 01:00-23:00 Cairo match, captions match plan."
 }
