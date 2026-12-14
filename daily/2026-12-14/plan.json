@@ -242,7 +242,10 @@
      "post_id": "108430475234604_1160220203431617"
     },
     "ig": {
-     "status": "pending"
+     "status": "failed",
+     "attempts": 3,
+     "last_attempt_utc": "2026-12-14T05:08Z",
+     "error": "Instagram unknown error via Windsor (image URL verified 200, 1080x1350 JPEG)"
     }
    }
   },
