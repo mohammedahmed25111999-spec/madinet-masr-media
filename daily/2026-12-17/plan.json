@@ -437,7 +437,9 @@
      "post_id": "108430475234604_1163454026441568"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18135143053848489",
+     "published_at": "2026-12-17T11:04:46Z"
     }
    },
    "reel": {
@@ -470,10 +472,15 @@
      "تقسيط حتى 10 سنين… كلمنا"
     ],
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1163958323057805",
+     "video_id": "2412236986299426",
+     "published_at": "2026-12-17T11:04:46Z"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18115216124352022",
+     "published_at": "2026-12-17T11:04:46Z"
     }
    }
   },
