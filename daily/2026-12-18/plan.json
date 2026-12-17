@@ -35,10 +35,14 @@
     "source_photo": "sarai/sarai-021.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-00.jpg",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1164555036331467",
+     "published_at_utc": "2026-12-17T22:13Z"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18113658533360661",
+     "published_at_utc": "2026-12-17T22:13Z"
     }
    }
   },
@@ -64,8 +68,9 @@
     "source_photo": "taj-city/taj-024.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-01.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-17T23:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-17T23:00:00Z",
+     "post_id": "108430475234604_1164552009665103"
     },
     "ig": {
      "status": "pending"
@@ -80,8 +85,9 @@
     "source_photo": "sarai/sarai-003.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-02.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T00:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T00:00:00Z",
+     "post_id": "108430475234604_1164552052998432"
     },
     "ig": {
      "status": "skipped",
@@ -111,8 +117,9 @@
     "source_photo": "sarai/sarai-008.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-03.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T01:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T01:00:00Z",
+     "post_id": "108430475234604_1164552102998427"
     },
     "ig": {
      "status": "pending"
@@ -141,8 +148,9 @@
     "source_photo": "sarai/sarai-025.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-04.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T02:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T02:00:00Z",
+     "post_id": "108430475234604_1164552159665088"
     },
     "ig": {
      "status": "pending"
@@ -157,8 +165,9 @@
     "source_photo": "sarai/sarai-023.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-05.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T03:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T03:00:00Z",
+     "post_id": "108430475234604_1164552209665083"
     },
     "ig": {
      "status": "skipped",
@@ -184,12 +193,13 @@
      "years": 12
     },
     "hook": "3 غرف وجنينة خاصة كبيرة",
-    "caption": "3 غرف على الأرض… وجنينة 205 م².\n\nGarden Apartment في The Butterfly من مدينة مصر: 137 م² مباني في الدور الأرضي، و3 غرف نوم، وجنينة خاصة 205 م². ودي أكبر جنينة في شقق الـ 3 غرف بجنينة المتاحة في The Butterfly حسب آخر تحديث عندنا.\n\nمساحة برّه أكبر من البيت، من غير مصاريف فيلا.\n\n🌿 Garden Apartment – The Butterfly\n🛏 3 غرف نوم\n📐 مساحة مباني 137 م²\n🌳 جنينة 205 م²\n💳 مقدم 5% = 723,110 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"بترفلاي 205\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع The Butterfly)\n\n#ذا_بترفلاي #TheButterfly #شقة_بجنينة #GardenApartment #شقة_3_غرف #تقسيط_12_سنة #مدينة_مصر #MadinetMasr",
+    "caption": "3 غرف على الأرض… وجنينة 205 م².\n\nGarden Apartment في The Butterfly من مدينة مصر: 137 م² مباني في الدور الأرضي، و3 غرف نوم، وجنينة خاصة 205 م². ودي أكبر جنينة في شقق الـ 3 غرف بجنينة المتاحة في The Butterfly حسب آخر تحديث عندنا.\n\nمساحة برّه أكبر من البيت نفسه، وكله على دور واحد.\n\n🌿 Garden Apartment – The Butterfly\n🛏 3 غرف نوم\n📐 مساحة مباني 137 م²\n🌳 جنينة 205 م²\n💳 مقدم 5% = 723,110 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"بترفلاي 205\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمعات مدينة مصر للتوضيح، وليست صورة الوحدة أو مشروع The Butterfly)\n\n#ذا_بترفلاي #TheButterfly #شقة_بجنينة #GardenApartment #شقة_3_غرف #تقسيط_12_سنة #مدينة_مصر #MadinetMasr",
     "source_photo": "sarai/sarai-058.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-06.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T04:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T04:00:00Z",
+     "post_id": "108430475234604_1164552289665075"
     },
     "ig": {
      "status": "pending"
@@ -218,8 +228,9 @@
     "source_photo": "sarai/sarai-002.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-07.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T05:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T05:00:00Z",
+     "post_id": "108430475234604_1164552696331701"
     },
     "ig": {
      "status": "pending"
@@ -234,8 +245,9 @@
     "source_photo": "taj-city/taj-018.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-08.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T06:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T06:00:00Z",
+     "post_id": "108430475234604_1164552779665026"
     },
     "ig": {
      "status": "skipped",
@@ -265,8 +277,9 @@
     "source_photo": "sarai/sarai-052.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-09.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T07:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T07:00:00Z",
+     "post_id": "108430475234604_1164552826331688"
     },
     "ig": {
      "status": "pending"
@@ -295,8 +308,9 @@
     "source_photo": "taj-city/taj-015.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-10.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T08:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T08:00:00Z",
+     "post_id": "108430475234604_1164552882998349"
     },
     "ig": {
      "status": "pending"
@@ -311,8 +325,9 @@
     "source_photo": "sarai/sarai-047.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-11.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T09:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T09:00:00Z",
+     "post_id": "108430475234604_1164552939665010"
     },
     "ig": {
      "status": "skipped",
@@ -342,8 +357,9 @@
     "source_photo": "sarai/sarai-054.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-12.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T10:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T10:00:00Z",
+     "post_id": "108430475234604_1164553442998293"
     },
     "ig": {
      "status": "pending"
@@ -397,8 +413,9 @@
     "source_photo": "sarai/sarai-030.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-13.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T11:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T11:00:00Z",
+     "post_id": "108430475234604_1164553489664955"
     },
     "ig": {
      "status": "pending"
@@ -463,8 +480,9 @@
     "source_photo": "sarai/sarai-017.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-14.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T12:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T12:00:00Z",
+     "post_id": "108430475234604_1164553566331614"
     },
     "ig": {
      "status": "pending"
@@ -479,8 +497,9 @@
     "source_photo": "taj-city/taj-030.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-15.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T13:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T13:00:00Z",
+     "post_id": "108430475234604_1164553646331606"
     },
     "ig": {
      "status": "skipped",
@@ -510,8 +529,9 @@
     "source_photo": "sarai/sarai-046.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-16.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T14:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T14:00:00Z",
+     "post_id": "108430475234604_1164553762998261"
     },
     "ig": {
      "status": "pending"
@@ -540,8 +560,9 @@
     "source_photo": "taj-city/taj-026.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-17.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T15:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T15:00:00Z",
+     "post_id": "108430475234604_1164553846331586"
     },
     "ig": {
      "status": "pending"
@@ -595,8 +616,9 @@
     "source_photo": "sarai/sarai-022.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-18.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T16:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T16:00:00Z",
+     "post_id": "108430475234604_1164554329664871"
     },
     "ig": {
      "status": "pending"
@@ -661,8 +683,9 @@
     "source_photo": "sarai/sarai-041.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-19.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T17:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T17:00:00Z",
+     "post_id": "108430475234604_1164554386331532"
     },
     "ig": {
      "status": "pending"
@@ -691,8 +714,9 @@
     "source_photo": "sarai/sarai-039.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-20.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T18:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T18:00:00Z",
+     "post_id": "108430475234604_1164554419664862"
     },
     "ig": {
      "status": "pending"
@@ -746,8 +770,9 @@
     "source_photo": "taj-city/taj-011.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-21.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T19:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T19:00:00Z",
+     "post_id": "108430475234604_1164554476331523"
     },
     "ig": {
      "status": "pending"
@@ -798,8 +823,9 @@
     "source_photo": "sarai/sarai-009.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-22.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T20:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T20:00:00Z",
+     "post_id": "108430475234604_1164554606331510"
     },
     "ig": {
      "status": "skipped",
@@ -829,13 +855,15 @@
     "source_photo": "sarai/sarai-035.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-18/post-23.jpg",
     "fb": {
-     "status": "pending",
-     "scheduled_publish_time_utc": "2026-12-18T21:00:00Z"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-18T21:00:00Z",
+     "post_id": "108430475234604_1164554739664830"
     },
     "ig": {
      "status": "pending"
     }
    }
   }
- }
+ },
+ "fb_scheduled_verified_at": "2026-12-18 00:13 Cairo: 23 scheduled posts listed and re-read, times 01:00-23:00 Cairo match, captions match plan. Stale 14 Dec hour-07 post (108430475234604_1160220203431617) still listed unpublished; left untouched."
 }
