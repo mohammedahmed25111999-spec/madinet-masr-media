@@ -767,7 +767,9 @@
      "post_id": "108430475234604_1165611249559179"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18206673088387614",
+     "published_at_utc": "2026-12-19T18:03:48Z"
     }
    },
    "story": {
@@ -789,10 +791,15 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-19/story-20.jpg",
     "source_photo": "sarai/sarai-008.jpg",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "1709439464097778",
+     "photo_id": "1166467199473584",
+     "published_at_utc": "2026-12-19T18:03:48Z"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18660943018048297",
+     "published_at_utc": "2026-12-19T18:03:48Z"
     }
    }
   },
