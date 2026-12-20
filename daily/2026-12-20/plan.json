@@ -597,7 +597,9 @@
      "post_id": "108430475234604_1166622379458066"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18122490343797992",
+     "at": "2026-12-20T15:03:44.449204Z"
     }
    },
    "story": {
@@ -619,10 +621,15 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-20/story-17.jpg",
     "source_photo": "taj-city/taj-011.jpg",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "1664793641360715",
+     "photo_id": "1167338266053144",
+     "at": "2026-12-20T15:03:44.449204Z"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18038962127675130",
+     "at": "2026-12-20T15:03:44.449204Z"
     }
    }
   },
