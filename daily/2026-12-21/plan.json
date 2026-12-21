@@ -848,7 +848,9 @@
      "post_id": "108430475234604_1167655629354741"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18126538985062295",
+     "published_at_utc": "2026-12-21T19:03:31Z"
     }
    },
    "reel": {
@@ -882,10 +884,14 @@
     ],
     "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-21/reel-21.mp4",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1168544829265821",
+     "video_id": "1172583652162879"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "note": "call timed out; confirmed in Windsor action history",
+     "published_at_utc": "2026-12-21T19:05:20Z"
     }
    }
   },
