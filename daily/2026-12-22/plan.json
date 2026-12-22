@@ -523,7 +523,11 @@
      "post_id": "108430475234604_1168656485921322"
     },
     "ig": {
-     "status": "planned"
+     "status": "published",
+     "media_id": "17965506795332392",
+     "published_at_utc": "2026-12-22T12:03:56Z",
+     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-22/post-14-ig.jpg",
+     "note": "Headline changed to \"165 متر على دور واحد\": original \"أكبر 3 غرف في تلالا\" ignores garden apts 215.4/171.2. FB went out with the original image."
     }
    }
   },
