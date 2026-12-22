@@ -810,10 +810,14 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-22/story-20-note.jpg",
     "source_photo": "sarai/sarai-034.jpg",
     "fb": {
-     "status": "planned"
+     "status": "published",
+     "post_id": "1426990746178326",
+     "published_at_utc": "2026-12-22T18:04:47Z"
     },
     "ig": {
-     "status": "planned"
+     "status": "published",
+     "media_id": "18112108193358474",
+     "published_at_utc": "2026-12-22T18:04:47Z"
     }
    }
   },
