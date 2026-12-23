@@ -379,7 +379,8 @@
      "post_id": "108430475234604_1169704585816512"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18121276505465342"
     }
    },
    "story": {
@@ -403,10 +404,13 @@
     "source_photo": "sarai/sarai-047.jpg",
     "note_on_image": "الصورة من مجتمعات مدينة مصر للتوضيح، وليست من تلالا",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "1133376086414002",
+     "photo_id": "1170227749097529"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18124978705983914"
     }
    }
   },
