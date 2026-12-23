@@ -599,7 +599,8 @@
      "post_id": "108430475234604_1169704945816476"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18001717089022525"
     }
    },
    "story": {
@@ -623,10 +624,13 @@
     "source_photo": "sarai/sarai-061.jpg",
     "note_on_image": "الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "1542991277681265",
+     "photo_id": "1170630145723956"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18114157754190967"
     }
    }
   },
