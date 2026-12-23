@@ -831,7 +831,10 @@
      "post_id": "108430475234604_1169705265816444"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18130441141713539",
+     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-23/post-21-ig.jpg",
+     "note": "Headline reworded for clarity (largest Quatro garden)."
     }
    },
    "reel": {
@@ -865,10 +868,13 @@
     ],
     "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-23/reel-21.mp4",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1170902045696766",
+     "video_id": "1899395837855965"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "17998224876070357"
     }
    }
   },
