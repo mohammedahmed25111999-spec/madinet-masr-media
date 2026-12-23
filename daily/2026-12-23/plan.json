@@ -768,7 +768,8 @@
      "post_id": "108430475234604_1169705115816459"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18123549265783794"
     }
    },
    "story": {
@@ -792,10 +793,13 @@
     "source_photo": "taj-city/taj-030.jpg",
     "note_on_image": "الصورة من تاج سيتي للتوضيح، وليست صورة الوحدة",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "1139705079105415",
+     "photo_id": "1170844129035891"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18113042774257676"
     }
    }
   },
