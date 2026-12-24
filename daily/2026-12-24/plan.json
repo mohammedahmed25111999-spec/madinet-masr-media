@@ -453,7 +453,9 @@
      "post_id": "108430475234604_1171041205682850"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "17956668702348148",
+     "published_at_utc": "2026-12-24T11:03:50Z"
     }
    },
    "reel": {
@@ -485,13 +487,14 @@
      "مقدم 5% = 2,152,829 جنيه",
      "تقسيط حتى 15 سنة… كلمنا"
     ],
-    "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-24/reel-13.mp4",
+    "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-24/reel-13-note.mp4",
     "fb": {
      "status": "pending"
     },
     "ig": {
      "status": "pending"
-    }
+    },
+    "note_on_video": "الصور من مجتمعات مدينة مصر للتوضيح، وليست من تلالا"
    }
   },
   "14": {
