@@ -387,7 +387,9 @@
      "post_id": "108430475234604_1171041125682858"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18106828346383063",
+     "published_at_utc": "2026-12-24T10:03:55Z"
     }
    },
    "story": {
@@ -411,10 +413,15 @@
     "source_photo": "sarai/sarai-025.jpg",
     "note_on_image": "الصورة من مجتمعات مدينة مصر، وليست من بترفلاي",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "1218212590646378",
+     "photo_id": "1171603322293305",
+     "published_at_utc": "2026-12-24T10:03:55Z"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18124926742964792",
+     "published_at_utc": "2026-12-24T10:03:55Z"
     }
    }
   },
