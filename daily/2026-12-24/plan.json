@@ -128,7 +128,10 @@
      "post_id": "108430475234604_1171040299016274"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18167070445563777",
+     "published_at_utc": "2026-12-24T01:04:12Z",
+     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-24/post-03-ig.jpg"
     }
    }
   },
