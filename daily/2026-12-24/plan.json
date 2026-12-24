@@ -855,7 +855,9 @@
      "post_id": "108430475234604_1171041799016124"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18074340311789297",
+     "published_at_utc": "2026-12-24T19:05:17Z"
     }
    },
    "reel": {
@@ -887,13 +889,18 @@
      "مقدم 5% = 797,451 جنيه",
      "تقسيط حتى 12 سنة… كلمنا"
     ],
-    "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-24/reel-21.mp4",
+    "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-24/reel-21-note.mp4",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1172124108907893",
+     "published_at_utc": "2026-12-24T19:05:17Z"
     },
     "ig": {
-     "status": "pending"
-    }
+     "status": "published",
+     "media_id": "18127863583944224",
+     "published_at_utc": "2026-12-24T19:05:17Z"
+    },
+    "note_on_video": "الصور من مجتمعات مدينة مصر للتوضيح، وليست من بترفلاي"
    }
   },
   "22": {
