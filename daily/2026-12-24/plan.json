@@ -489,10 +489,14 @@
     ],
     "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-24/reel-13-note.mp4",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1171649378955366",
+     "published_at_utc": "2026-12-24T11:05:32Z"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18217580236324622",
+     "published_at_utc": "2026-12-24T11:05:32Z"
     },
     "note_on_video": "الصور من مجتمعات مدينة مصر للتوضيح، وليست من تلالا"
    }
