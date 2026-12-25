@@ -450,7 +450,9 @@
      "post_id": "108430475234604_1172253718894932"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18393449170233941",
+     "published_at_utc": "2026-12-25T11:04:55Z"
     }
    },
    "reel": {
@@ -484,10 +486,14 @@
     ],
     "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-25/reel-13.mp4",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1172856445501326",
+     "published_at_utc": "2026-12-25T11:04:55Z"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18203337934399166",
+     "published_at_utc": "2026-12-25T11:04:55Z"
     },
     "note_on_video": "already baked into the video"
    }
