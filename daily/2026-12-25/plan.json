@@ -526,7 +526,10 @@
      "post_id": "108430475234604_1172253778894926"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18123944419988427",
+     "published_at_utc": "2026-12-25T12:03:48Z",
+     "caption_note": "IG caption: removed unverified line about where the extra 21 m2 is; FB has the original"
     }
    }
   },
