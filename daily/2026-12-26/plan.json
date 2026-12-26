@@ -677,7 +677,8 @@
      "post_id": "108430475234604_1173364925450478"
     },
     "ig": {
-     "status": "pending"
+     "status": "missed",
+     "reason": "hour 18 run failed before publishing; not published late"
     }
    },
    "reel": {
@@ -711,10 +712,12 @@
     ],
     "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-26/reel-18.mp4",
     "fb": {
-     "status": "pending"
+     "status": "missed",
+     "reason": "hour 18 run failed before publishing; not published late"
     },
     "ig": {
-     "status": "pending"
+     "status": "missed",
+     "reason": "hour 18 run failed before publishing; not published late"
     },
     "note_on_video": "not needed"
    }
@@ -747,7 +750,9 @@
      "post_id": "108430475234604_1173365035450467"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "17973732786227431",
+     "published_at_utc": "2026-12-26T17:03:30Z"
     }
    }
   },
