@@ -73,7 +73,9 @@
      "post_id": "108430475234604_1174358068684497"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "17925662973243263",
+     "published_at_utc": "2026-12-26T23:03:39Z"
     }
    }
   },
