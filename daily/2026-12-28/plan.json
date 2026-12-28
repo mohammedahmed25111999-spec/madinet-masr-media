@@ -746,10 +746,13 @@
     "fb": {
      "status": "scheduled",
      "scheduled_publish_time_utc": "2026-12-28T17:00:00Z",
-     "post_id": "108430475234604_1175354488584855"
+     "post_id": "108430475234604_1175354488584855",
+     "note": "left the scheduled list at its hour"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "published_at": "2026-12-28T17:03:29Z",
+     "media_id": "18103442120678907"
     }
    }
   },
