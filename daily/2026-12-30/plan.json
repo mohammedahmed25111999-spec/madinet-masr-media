@@ -533,7 +533,7 @@
     "source_photo": "taj-city/taj-002.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-30/post-15.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2026-12-30T13:00:00Z",
      "post_id": "108430475234604_1177397045047266"
     },
@@ -566,12 +566,13 @@
     "source_photo": "sarai/sarai-047.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-30/post-16.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2026-12-30T14:00:00Z",
      "post_id": "108430475234604_1177397101713927"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "17910786792604456"
     }
    }
   },
