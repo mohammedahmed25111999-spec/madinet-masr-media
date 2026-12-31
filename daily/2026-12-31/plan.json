@@ -668,7 +668,8 @@
      "post_id": "108430475234604_1178416351612002"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18125606047969478"
     }
    },
    "reel": {
@@ -703,10 +704,12 @@
     "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-31/reel-18.mp4",
     "note_on_video": "baked in",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1179229718197332"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18063431849810045"
     }
    }
   },
