@@ -209,14 +209,14 @@
     "source_photo": "taj-city/taj-009.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-31/post-06.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2026-12-31T04:00:00Z",
      "post_id": "108430475234604_1178415474945423"
     },
     "ig": {
      "status": "published",
      "media_id": "18138130549755419",
-     "published_at": "2026-12-31 06:04 Cairo"
+     "published_at_cairo": "2026-12-31T06:04"
     }
    }
   },
