@@ -34,10 +34,14 @@
     "source_photo": "sarai/sarai-056.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-00.jpg",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1179597114827259",
+     "published_at_utc": "2026-12-31T22:12:05Z"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18197735761407745",
+     "published_at_utc": "2026-12-31T22:12:20Z"
     }
    }
   },
@@ -64,7 +68,9 @@
     "source_photo": "sarai/sarai-058.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-01.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2026-12-31T23:00:00Z",
+     "post_id": "108430475234604_1179594628160841"
     },
     "ig": {
      "status": "pending"
@@ -79,7 +85,9 @@
     "source_photo": "sarai/sarai-025.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-02.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T00:00:00Z",
+     "post_id": "108430475234604_1179594674827503"
     },
     "ig": {
      "status": "skipped",
@@ -110,7 +118,9 @@
     "source_photo": "taj-city/taj-017.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-03.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T01:00:00Z",
+     "post_id": "108430475234604_1179594728160831"
     },
     "ig": {
      "status": "pending"
@@ -140,7 +150,9 @@
     "source_photo": "sarai/sarai-055.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-04.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T02:00:00Z",
+     "post_id": "108430475234604_1179594811494156"
     },
     "ig": {
      "status": "pending"
@@ -155,7 +167,9 @@
     "source_photo": "taj-city/taj-022.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-05.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T03:00:00Z",
+     "post_id": "108430475234604_1179594888160815"
     },
     "ig": {
      "status": "skipped",
@@ -186,7 +200,9 @@
     "source_photo": "taj-city/taj-024.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-06.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T04:00:00Z",
+     "post_id": "108430475234604_1179594974827473"
     },
     "ig": {
      "status": "pending"
@@ -216,7 +232,9 @@
     "source_photo": "sarai/sarai-022.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-07.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T05:00:00Z",
+     "post_id": "108430475234604_1179595081494129"
     },
     "ig": {
      "status": "pending"
@@ -231,7 +249,9 @@
     "source_photo": "taj-city/taj-010.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-08.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T06:00:00Z",
+     "post_id": "108430475234604_1179595131494124"
     },
     "ig": {
      "status": "skipped",
@@ -262,7 +282,9 @@
     "source_photo": "sarai/sarai-053.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-09.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T07:00:00Z",
+     "post_id": "108430475234604_1179595204827450"
     },
     "ig": {
      "status": "pending"
@@ -292,7 +314,9 @@
     "source_photo": "sarai/sarai-004.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-10.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T08:00:00Z",
+     "post_id": "108430475234604_1179595341494103"
     },
     "ig": {
      "status": "pending"
@@ -303,11 +327,13 @@
    "post": {
     "kind": "educational",
     "hook": "300 ألف تجيب إيه؟",
-    "caption": "معاك حوالي 300 ألف جنيه مقدم؟ دي 5 بيوت مختلفة تختار منهم:\n\n🌿 استوديو بجنينة، ÉTAJE، تاج سيتي\n37 م² + جنينة 30 م² | 💳 289,029 جنيه\n\n☕ شقة بتراس، Club Views، سراي\n83.3 م² + تراس 19.3 م² | 💳 294,081 جنيه\n\n🏢 شقة في الدور الخامس، ÉTAJE، تاج سيتي\n53 م² | 💳 297,351 جنيه\n\n🏢 شقة في الدور الخامس، esse residence، سراي\n79.41 م² | 💳 306,083 جنيه\n\n🏢 شقة في الدور الأول، The Butterfly\n82 م² | 💳 317,867 جنيه\n\n(الشقق الأربعة غرفة نوم واحدة. المقدم = 5%، حسب آخر تحديث عندنا. تقسيط تاج سيتي حتى 10 سنين، وسراي وThe Butterfly حتى 12)\n\nلو المساحة أهم حاجة عندك، بص على Club Views: 83.3 م² والتراس فوقيهم.\n\nابعت \"300\" على واتساب، وقولنا أنهي واحد فيهم أقرب ليك.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة أي من الوحدات)\n\n#مقدم_بسيط #شقة_غرفة_نوم #استوديو #تاج_سيتي #سراي #ذا_بترفلاي #مدينة_مصر",
+    "caption": "معاك حوالي 300 ألف جنيه مقدم؟ دي 5 بيوت مختلفة تختار منهم:\n\n🌿 استوديو بجنينة، ÉTAJE، تاج سيتي\n37 م² + جنينة 30 م² | 💳 289,029 جنيه\n\n☕ شقة بتراس، Club Views، سراي\n83.3 م² + تراس 19.3 م² | 💳 294,081 جنيه\n\n🏢 شقة في الدور الخامس، ÉTAJE، تاج سيتي\n53 م² | 💳 297,351 جنيه\n\n🏢 شقة في الدور الخامس، esse residence، سراي\n79.41 م² | 💳 306,083 جنيه\n\n🏢 شقة في الدور الأول، The Butterfly\n82 م² | 💳 317,867 جنيه\n\n(الشقق الأربعة غرفة نوم واحدة. المقدم = 5%، حسب آخر تحديث عندنا. تقسيط تاج سيتي حتى 10 سنين، وسراي وThe Butterfly حتى 12)\n\nلو المساحة أهم حاجة عندك، بص على Club Views: 83.3 م² ومعاها تراس.\n\nابعت \"300\" على واتساب، وقولنا أنهي واحد فيهم أقرب ليك.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من تاج سيتي للتوضيح، وليست صورة أي من الوحدات)\n\n#مقدم_بسيط #شقة_غرفة_نوم #استوديو #تاج_سيتي #سراي #ذا_بترفلاي #مدينة_مصر",
     "source_photo": "taj-city/taj-025.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-11.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T09:00:00Z",
+     "post_id": "108430475234604_1179595454827425"
     },
     "ig": {
      "status": "skipped",
@@ -338,7 +364,9 @@
     "source_photo": "sarai/sarai-051.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-12.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T10:00:00Z",
+     "post_id": "108430475234604_1179595518160752"
     },
     "ig": {
      "status": "pending"
@@ -394,7 +422,9 @@
     "source_photo": "taj-city/taj-015.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-13.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T11:00:00Z",
+     "post_id": "108430475234604_1179596274827343"
     },
     "ig": {
      "status": "pending"
@@ -462,7 +492,9 @@
     "source_photo": "sarai/sarai-029.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-14.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T12:00:00Z",
+     "post_id": "108430475234604_1179596331494004"
     },
     "ig": {
      "status": "pending"
@@ -477,7 +509,9 @@
     "source_photo": "sarai/sarai-013.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-15.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T13:00:00Z",
+     "post_id": "108430475234604_1179596398160664"
     },
     "ig": {
      "status": "skipped",
@@ -508,7 +542,9 @@
     "source_photo": "sarai/sarai-024.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-16.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T14:00:00Z",
+     "post_id": "108430475234604_1179596458160658"
     },
     "ig": {
      "status": "pending"
@@ -538,7 +574,9 @@
     "source_photo": "sarai/sarai-047.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-17.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T15:00:00Z",
+     "post_id": "108430475234604_1179596524827318"
     },
     "ig": {
      "status": "pending"
@@ -594,7 +632,9 @@
     "source_photo": "taj-city/taj-030.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-18.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T16:00:00Z",
+     "post_id": "108430475234604_1179596581493979"
     },
     "ig": {
      "status": "pending"
@@ -662,7 +702,9 @@
     "source_photo": "sarai/sarai-032.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-19.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T17:00:00Z",
+     "post_id": "108430475234604_1179596654827305"
     },
     "ig": {
      "status": "pending"
@@ -692,7 +734,9 @@
     "source_photo": "sarai/sarai-014.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-20.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T18:00:00Z",
+     "post_id": "108430475234604_1179596718160632"
     },
     "ig": {
      "status": "pending"
@@ -748,7 +792,9 @@
     "source_photo": "sarai/sarai-027.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-21.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T19:00:00Z",
+     "post_id": "108430475234604_1179596831493954"
     },
     "ig": {
      "status": "pending"
@@ -797,11 +843,13 @@
    "post": {
     "kind": "educational",
     "hook": "قاموس العقارات",
-    "caption": "Typical؟ Loft؟ S Villa؟ لو بتقرا إعلانات العقارات وبتعمل نفسك فاهم، البوست ده ليك.\n\n🏢 Typical: شقة في دور متكرر، مش الأرضي.\n🌿 Garden: وحدة في الدور الأرضي معاها جنينة خاصة.\n🪜 Duplex: بيت على دورين بسلم جوّه.\n☀️ Loft: عندنا، شقة غرفة نوم في الدور الخامس معاها روف خاص.\n🏡 Town House: بيت ليك من الأرض للسقف، بس لازق في جيران.\n🏡 Twin House: بيتين بس لازقين في بعض.\n🏰 Stand Alone: فيلا مستقلة، من غير حيطة مشتركة.\n📐 BUA: مساحة المباني، من غير الجنينة والروف.\n\nالاسم ممكن يفرق من شركة للتانية، فاطلب المخطط دايماً. المخطط مابيختلفش عليه اتنين.\n\nاحفظ البوست للإعلان الجاي. وفيه كلمة تانية مش واضحة؟ ابعتهالنا على واتساب ونشرحها.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي)\n\n#نصايح_عقارية #دوبلكس #تاون_هاوس #لوفت #شراء_شقة #القاهرة_الجديدة #مدينة_مصر",
+    "caption": "Typical؟ Loft؟ BUA؟ كلمات بتقابلك في كل إعلان عقارات، ومحدش بيشرحها.\n\n🏢 Typical: شقة في دور متكرر، مش الأرضي.\n🌿 Garden: وحدة في الدور الأرضي معاها جنينة خاصة.\n🪜 Duplex: بيت على دورين بسلم جوّه.\n☀️ Loft: عندنا، شقة غرفة نوم في الدور الخامس معاها روف خاص.\n🏡 Town House: بيت ليك من الأرض للسقف، بس لازق في جيران.\n🏡 Twin House: بيتين بس لازقين في بعض.\n🏰 Stand Alone: فيلا مستقلة، من غير حيطة مشتركة.\n📐 BUA: مساحة المباني، من غير الجنينة والروف.\n\nالاسم ممكن يفرق من شركة للتانية، فاطلب المخطط دايماً. المخطط مابيختلفش عليه اتنين.\n\nاحفظ البوست للإعلان الجاي. وفيه كلمة تانية مش واضحة؟ ابعتهالنا على واتساب ونشرحها.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي)\n\n#نصايح_عقارية #دوبلكس #تاون_هاوس #لوفت #شراء_شقة #القاهرة_الجديدة #مدينة_مصر",
     "source_photo": "sarai/sarai-021.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-22.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T20:00:00Z",
+     "post_id": "108430475234604_1179596901493947"
     },
     "ig": {
      "status": "skipped",
@@ -832,12 +880,15 @@
     "source_photo": "sarai/sarai-052.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-23.jpg",
     "fb": {
-     "status": "pending"
+     "status": "scheduled",
+     "scheduled_publish_time_utc": "2027-01-01T21:00:00Z",
+     "post_id": "108430475234604_1179597034827267"
     },
     "ig": {
      "status": "pending"
     }
    }
   }
- }
+ },
+ "fb_scheduled_verified_at": "2027-01-01 00:13 Cairo: 23 scheduled posts listed and re-read, 01:00-23:00 Cairo. Stale 14 Dec hour-07 post still listed; left untouched."
 }
