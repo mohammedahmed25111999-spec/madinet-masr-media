@@ -123,12 +123,14 @@
     "source_photo": "sarai/sarai-002.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-31/post-03.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2026-12-31T01:00:00Z",
      "post_id": "108430475234604_1178415288278775"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18125753273060785",
+     "published_at_cairo": "2026-12-31T03:04"
     }
    }
   },
