@@ -831,12 +831,13 @@
     "source_photo": "sarai/sarai-037.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-31/post-21.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2026-12-31T19:00:00Z",
      "post_id": "108430475234604_1178416574945313"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18135297577948490"
     }
    },
    "reel": {
@@ -855,7 +856,7 @@
      "years": 12,
      "unit_name": "ELM TREE PARK - 21 - 119 - A"
     },
-    "caption": "S Villa في سراي بـ 3 غرف واسعين 🏡\n\n🏡 S Villa A – ELM TREE PARK، سراي\n🛏 3 غرف نوم\n📐 مساحة مباني 212 م²\n🌳 جنينة 69 م²\n💳 مقدم 5% = 1,067,462 جنيه\n🗓 تقسيط حتى 12 سنة\n\n212 م² لـ 3 غرف نوم بس، مساحة كبيرة لعدد غرف قليل. من مدينة مصر، حسب آخر تحديث عندنا.\n\nابعت \"إلم فيلا\" على واتساب أو كلمنا.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصور من مجتمع سراي للتوضيح، وليست صور الوحدة)\n\n#سراي #Sarai #ELMTreePark #SVilla #فيلا_للبيع #فيلا_3_غرف #reels #ريلز",
+    "caption": "S Villa في سراي: 212 متر لـ 3 غرف نوم 🏡\n\n🏡 S Villa A – ELM TREE PARK، سراي\n🛏 3 غرف نوم\n📐 مساحة مباني 212 م²\n🌳 جنينة 69 م²\n💳 مقدم 5% = 1,067,462 جنيه\n🗓 تقسيط حتى 12 سنة\n\nواحدة من فيلات ELM TREE PARK، من مدينة مصر، حسب آخر تحديث عندنا.\n\nابعت \"إلم فيلا\" على واتساب أو كلمنا.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصور من مجتمع سراي للتوضيح، وليست صور الوحدة)\n\n#سراي #Sarai #ELMTreePark #SVilla #فيلا_للبيع #فيلا_3_غرف #reels #ريلز",
     "source_photos": [
      "sarai/sarai-014.jpg",
      "sarai/sarai-035.jpg",
@@ -871,10 +872,12 @@
     "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2026-12-31/reel-21.mp4",
     "note_on_video": "not needed",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "108430475234604_1179429194844051"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18112222142526508"
     }
    }
   },
