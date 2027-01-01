@@ -207,12 +207,15 @@
     "source_photo": "taj-city/taj-024.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-06.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2027-01-01T04:00:00Z",
      "post_id": "108430475234604_1179594974827473"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18113612041963815",
+     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-06-ig.jpg",
+     "note": "photo changed to taj-002: a rubbish bin is visible in taj-024"
     }
    }
   },
