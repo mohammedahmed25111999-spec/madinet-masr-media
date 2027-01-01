@@ -242,12 +242,15 @@
     "source_photo": "sarai/sarai-022.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-07.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2027-01-01T05:00:00Z",
      "post_id": "108430475234604_1179595081494129"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18667426450057047",
+     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-07-ig.jpg",
+     "note": "photo changed to sarai-037: construction props and debris visible in sarai-022"
     }
    }
   },
