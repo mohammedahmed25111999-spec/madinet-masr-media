@@ -662,12 +662,13 @@
     "source_photo": "taj-city/taj-030.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-18.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2027-01-01T16:00:00Z",
      "post_id": "108430475234604_1179596581493979"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18119613704227800"
     }
    },
    "reel": {
@@ -702,10 +703,13 @@
     "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/reel-18.mp4",
     "note_on_video": "baked in",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "video_id": "1454426771098013",
+     "post_id": "108430475234604_1180491751404462"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "note": "timed out, confirmed in Windsor history 16:05:38Z"
     }
    }
   },
