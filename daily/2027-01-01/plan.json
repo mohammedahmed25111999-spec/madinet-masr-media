@@ -384,7 +384,8 @@
      "post_id": "108430475234604_1179595518160752"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18612614725069942"
     }
    },
    "story": {
@@ -404,13 +405,15 @@
      "unit_name": "The Butterfly - 12 - 759 - 3C"
     },
     "hook": "205 متر جنينة لشقتك",
-    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/story-12.jpg",
-    "source_photo": "sarai/sarai-018.jpg",
+    "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/story-12-fix.jpg",
+    "source_photo": "sarai/sarai-051.jpg",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "1104875208583726"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18108495818373455"
     }
    }
   },
