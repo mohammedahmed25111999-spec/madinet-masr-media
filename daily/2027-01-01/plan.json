@@ -440,12 +440,13 @@
     "source_photo": "taj-city/taj-015.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-13.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2027-01-01T11:00:00Z",
      "post_id": "108430475234604_1179596274827343"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18097291001298444"
     }
    },
    "reel": {
@@ -480,10 +481,13 @@
     "video_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/reel-13.mp4",
     "note_on_video": "not needed",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "video_id": "2642661652901959",
+     "post_id": "108430475234604_1180227811430856"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18053405309832253"
     }
    }
   },
