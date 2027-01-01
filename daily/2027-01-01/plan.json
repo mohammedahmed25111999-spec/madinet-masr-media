@@ -770,12 +770,13 @@
     "source_photo": "sarai/sarai-014.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/post-20.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2027-01-01T18:00:00Z",
      "post_id": "108430475234604_1179596718160632"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "17886063495547211"
     }
    },
    "story": {
@@ -798,10 +799,12 @@
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-01/story-20.jpg",
     "source_photo": "sarai/sarai-033.jpg",
     "fb": {
-     "status": "pending"
+     "status": "published",
+     "post_id": "1076066382216268"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "17920871223590742"
     }
    }
   },
