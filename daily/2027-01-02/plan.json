@@ -67,12 +67,16 @@
     "source_photo": "sarai/sarai-017.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-02/post-01.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2027-01-01T23:00:00Z",
      "post_id": "108430475234604_1180751441378493"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "18116250101312357",
+     "published_at_utc": "2027-01-01T23:04:00Z",
+     "caption": "89 شقة غرفتين متاحة في esse residence. أقل مقدم فيهم 453,261 جنيه.\n\nوالرقم ده على 112.88 م²، مش على شقة مضغوطة. في الدور الأول، في سراي من مدينة مصر، حسب آخر تحديث عندنا.\n\n🏢 شقة – esse residence، سراي\n🛏 غرفتين نوم\n📐 مساحة مباني 112.88 م²\n💳 مقدم 5% = 453,261 جنيه\n🗓 تقسيط حتى 12 سنة\n\nابعت \"إيسي غرفتين\" على واتساب، ونبعتلك المخطط وتفاصيل السداد.\n📞 01091940264\nواتساب: https://wa.me/message/OIOP6UDQEQXMN1\n\n(الصورة من مجتمع سراي للتوضيح، وليست صورة الوحدة)\n\n#سراي #Sarai #esseResidence #شقة_غرفتين #الدور_الأول #شقق_للبيع #مدينة_مصر",
+     "note": "IG caption says 89 (84 typical + 5 garden 2BR); FB went out with 84"
     }
    }
   },
