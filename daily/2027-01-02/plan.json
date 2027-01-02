@@ -243,12 +243,14 @@
     "source_photo": "sarai/sarai-054.jpg",
     "image_url": "https://raw.githubusercontent.com/mohammedahmed25111999-spec/madinet-masr-media/main/daily/2027-01-02/post-07.jpg",
     "fb": {
-     "status": "scheduled",
+     "status": "published",
      "scheduled_publish_time_utc": "2027-01-02T05:00:00Z",
      "post_id": "108430475234604_1180751901378447"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "17912234670599831",
+     "published_at_utc": "2027-01-02T05:03:23Z"
     }
    }
   },
