@@ -583,7 +583,9 @@
      "post_id": "108430475234604_1180752564711714"
     },
     "ig": {
-     "status": "pending"
+     "status": "published",
+     "media_id": "17940191982146623",
+     "published_at": "2027-01-02 16:03 Cairo"
     }
    }
   },
